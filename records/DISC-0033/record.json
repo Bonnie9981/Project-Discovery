@@ -1,0 +1,28 @@
+{
+  "id": "DISC-0033",
+  "line": "R-001",
+  "title": "新序列主線第三批：稜柱圖、Möbius 梯、3×n 格子的定位支配集與識別碼個數",
+  "status": "SUPPORTED_POSSIBLY_NEW",
+  "authors": ["orchestrator"],
+  "created_at": "2026-11-28T20:00:00+00:00",
+  "milestone": true,
+  "lean_theorems": [],
+  "candidates": {
+    "H1-LD-prism": {"status": "SUPPORTED_POSSIBLY_NEW", "proof": "computer-assisted: trace(T^n), Cayley-Hamilton bound D=256, BM on 2D exact terms (CRT); brute force n <= 10; no Lean"},
+    "H2-ID-prism": {"status": "SUPPORTED_POSSIBLY_NEW", "proof": "computer-assisted: trace(T^n), D=64; brute force n <= 10; no Lean"},
+    "H3-LD-moebius": {"status": "SUPPORTED_POSSIBLY_NEW", "proof": "computer-assisted: trace(R T^n), D=256; brute force n <= 10; no Lean"},
+    "H4-ID-moebius": {"status": "SUPPORTED_POSSIBLY_NEW", "proof": "computer-assisted: trace(R T^n), D=64; brute force n <= 10; no Lean"},
+    "H5-LD-grid3": {"status": "SUPPORTED_POSSIBLY_NEW", "proof": "computer-assisted: column transfer, vector identity mod primes (n >= 67), exact values below; no Lean"},
+    "H6-ID-grid3": {"status": "SUPPORTED_POSSIBLY_NEW", "proof": "computer-assisted: column transfer, vector identity mod primes (n >= 63), exact values below; no Lean"}
+  },
+  "critic": "critic (independent subagent)",
+  "critic_model": "opus",
+  "reviewer": "reviewer (independent subagent)",
+  "novelty": {
+    "status": "PENDING_REVIEW",
+    "sources_checked": ["offline OEIS snapshot 091a90f51479 (terms and full text)", "web search 2026-11-28 (literature.md S002)"],
+    "note": "No OEIS entry contains the six term lists; OEIS has dominating/total dominating counts for the same families but not LD/ID. MathSciNet/zbMATH not searched. Proposed by agent.",
+    "open": ["MathSciNet/zbMATH not checked", "no Lean formalization", "cyclic.py / fast_strip.py correctness supported by agreement with independent programs, not proved separately"],
+    "evidence": ["literature.md S001", "literature.md S002"]
+  }
+}

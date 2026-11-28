@@ -65,3 +65,47 @@ def test_strip_matches_window_dp():
         S = ST.Strip("ladder", prop)
         for n in range(S.lo + S.hi + S.K, 13):
             assert S.count(n) == T.stats(ST.ladder(n), prop, S.nb)[0]
+
+
+def _batch3():
+    p = ROOT / "results/prism-locating/code/check_batch3.py"
+    spec = importlib.util.spec_from_file_location("check_batch3", p)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+def test_local_masks_equal_full_list():
+    from discovery.newseq import cyclic as CY
+    from discovery.newseq import strip as ST
+    for f in (ST.ladder, ST.grid3, CY.prism, CY.moebius):
+        for prop in ("locating_dominating", "identifying_code", "open_locating"):
+            for n in range(3, 9):
+                a, b = T.masks_for(f(n), prop), T.local_masks(f(n), prop)
+                assert (a is None) == (b is None) and (a is None or set(a) == set(b))
+
+
+def test_cyclic_id_certificate_and_brute():
+    from discovery.newseq import cyclic as CY
+    m = _batch3()
+    for fam, f, tw in (("prism", CY.prism, False), ("moebius", CY.moebius, True)):
+        coef = CY.certify("identifying_code", tw)[0]
+        Q = [1] + [-c for c in coef]
+        while Q[-1] == 0:
+            Q.pop()
+        g = m.GF[f"{fam}_identifying_code"]
+        assert Q == g["Q"]
+        a = m.series(g["P"], g["Q"], 9)
+        assert [m.brute(f(n), "identifying_code") for n in range(3, 9)] == a[3:9]
+
+
+def test_fast_strip_reproduces_ladder_and_grid3():
+    from discovery.newseq import fast_strip as FS
+    coef, nfrom, _, _ = FS.certify("ladder", "identifying_code", nterms=60)
+    assert coef == [2, 2, 6, 10, -4, -1, -6, -8, -2, 8] and nfrom == 24
+    m = _batch3()
+    for prop in ("locating_dominating", "identifying_code"):
+        g = m.GF[f"grid3_{prop}"]
+        a = m.series(g["P"], g["Q"], 10)
+        d = FS.direct_counts("grid3", prop, range(1, 10))
+        assert [d[n] for n in range(1, 10)] == a[1:10]
