@@ -115,3 +115,30 @@ def berlekamp_massey(seq):
         else:
             m += 1
     return [-x for x in C[1:L + 1]]
+
+
+def local_masks(g, prop):
+    """Same list as masks_for for the properties below, but only pairs u, v at
+    distance <= 2 are formed and minimality is tested locally, so it runs in
+    near-linear time. Pairs at distance >= 3 have disjoint closed (and open)
+    neighbourhoods, so their set contains N[v] (resp. N(v)) and is never minimal."""
+    n = len(g)
+    opn = [frozenset(g[v]) for v in range(n)]
+    cl = [opn[v] | {v} for v in range(n)]
+    near = [set().union(*(cl[x] for x in cl[v])) for v in range(n)]
+    pairs = [(u, v) for u in range(n) for v in near[u] if u < v]
+    if prop == "identifying_code":
+        M = cl + [cl[u] ^ cl[v] for u, v in pairs]
+    elif prop == "locating_dominating":
+        M = cl + [(cl[u] ^ cl[v]) | {u, v} for u, v in pairs]
+    elif prop == "open_locating":
+        M = opn + [opn[u] ^ opn[v] for u, v in pairs]
+    else:
+        return masks_for(g, prop)
+    M = set(M)
+    if frozenset() in M:
+        return None
+    bymin = {}
+    for m in M:
+        bymin.setdefault(min(m), []).append(m)
+    return [m for m in M if not any(o < m for x in m for o in bymin.get(x, ()))]

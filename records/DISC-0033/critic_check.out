@@ -1,0 +1,7 @@
+prism LD: brute n=3..9 True [42, 149, 523, 1742, 6156]; own trace n=7..60 True; overlap True
+prism ID: brute n=3..9 True [16, 149, 413, 1416, 4805]; own trace n=7..60 True; overlap True
+moebius LD: brute n=3..9 True [16, 163, 513, 1768, 6170]; own trace n=7..60 True; overlap True
+moebius ID: brute n=3..9 True [16, 137, 413, 1400, 4805]; own trace n=7..60 True; overlap True
+3xn LD: brute n=1..6 True [4, 34, 229, 1566, 10627, 71989]; own DP n=1..80 True
+3xn ID: brute n=1..6 True [2, 29, 173, 1094, 7048, 45667]; own DP n=1..80 True
+ALL OK
