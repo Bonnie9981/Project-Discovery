@@ -1,0 +1,12 @@
+DATA len 52
+sim matches DATA: True
+row shape violations 0..700: 0
+closed form violations 0
+printed order4 failures 696 [5, 6, 7, 8, 9]
+printed order4 from n=4 failures 697 [4, 5, 6, 7, 8]
+correct order5 failures 0 []
+order5 from n=4 failures 1 [4]
+order5 first fail start 4
+denominator [1, -1, -2, 2, 1, -1]
+gf series ok True
+numerator deg 3 < 5 so order5 holds from n>=5; at n=4 holds? 

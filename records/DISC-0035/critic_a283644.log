@@ -1,0 +1,35 @@
+DATA len 20
+rule digits (MSB first) [1, 0, 1, 0, 1, 1, 0, 1, 1, 0]
+table by v=c+2s [0, 1, 1, 0, 1, 1, 0, 1, 0, 1]  equals bit v of 694: True
+sim matches DATA (first 20): True
+a(0..4)= ['1', '11', '101', '1101', '10101']
+Barker rec n>11 fails count 490 first [11, 12, 13, 14, 15] ; holds for n in 12..? -> []
+Barker g.f. mismatch indices (first 12): [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]  count 499  matches n<= 1
+new conj a(n)=a(n-2)+1e8 a(n-8)-1e8 a(n-10), n>15, failures n=16..500: 0
+ start 10 fails 3 [10, 11, 15]
+ start 11 fails 2 [11, 15]
+ start 12 fails 1 [15]
+ start 13 fails 1 [15]
+ start 14 fails 1 [15]
+ start 15 fails 1 [15]
+smallest n0 such that conj holds for all n0..500 : 16
+lengths of a(n) as decimal digit strings (n=0..20): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+n with leading zero in x-axis string: []
+--- g.f. 展開前 16 項 vs 資料（debug）
+0 1 1 OK
+1 11 11 OK
+2 111 101 DIFF
+3 1011 1101 DIFF
+4 10111 10101 DIFF
+5 101011 110101 DIFF
+6 1000111 1011101 DIFF
+7 11011011 11001101 DIFF
+8 110110111 101011101 DIFF
+9 1101101011 1101001101 DIFF
+10 11011000111 10111011101 DIFF
+11 110111011011 110011001101 DIFF
+12 1101010110111 1010111011101 DIFF
+13 11010101101011 11010011001101 DIFF
+14 110101011000111 101110111011101 DIFF
+15 1101010111011011 1100110111001101 DIFF
+den [1, -10, 0, 0, 0, 0, 0, 0, -1, 10]

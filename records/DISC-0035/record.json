@@ -1,0 +1,42 @@
+{
+  "id": "DISC-0035",
+  "line": "R-003",
+  "title": "Phase 2：逐條核對 DISC-0034 的 277 行公式與資料不一致：三條真勘誤（A265382 遞迴抄錯、A269637 遞迴少三項、A283644 Barker 猜想與資料矛盾）＋131 行細胞自動機起點清單",
+  "status": "SUPPORTED_KNOWN",
+  "authors": ["orchestrator"],
+  "created_at": "2026-12-03T10:30:00+00:00",
+  "milestone": false,
+  "lean_theorems": [],
+  "candidates": {
+    "A265382": {
+      "status": "SUPPORTED_KNOWN",
+      "proof": "Printed recurrence fails at n=5 on DATA (10 vs 27). Row shapes of Rule 158 (odd rows 111(0011)^m, even rows 111(0111)^(m-1)01) proved by induction with one table lookup per 4-cell group (paper/a265382-rule158.md); summing gives Barker's closed form and g.f.; the g.f. denominator gives the correct recurrence. Simulation to n=1000. No Lean."
+    },
+    "A269637": {
+      "status": "SUPPORTED_KNOWN",
+      "proof": "42-state transfer count reproduces DATA; printed order-10 recurrence fails at n=11; order-13 recurrence (printed + 583350 a(n-11) + 364874 a(n-12) + 80630 a(n-13)) has residual 0 for n=14..400 (> 42 consecutive), hence for all n (computer-assisted proof). A269640 already states order 13. Computer-assisted, no Lean."
+    },
+    "A283644": {
+      "status": "REFUTED",
+      "proof": "Barker's conjectured recurrence a(n)=10a(n-1)+a(n-8)-10a(n-9) (n>11) fails at n=12 on the entry's own DATA (1100110010101 vs 1010111011101) and at every n=12..500 in two independent simulations (numpy torus ca2d.py, pure-Python check_a283644.py; critic_a283644.py). The g.f. given with it is not equivalent and already fails at a(2) (111 vs 101). New conjecture a(n)=a(n-2)+10^8 a(n-8)-10^8 a(n-10), n>15, checked to n=500 only."
+    },
+    "ca-start-index": {
+      "status": "REFUTED",
+      "proof": "Stated ranges refuted by DATA (each fails at some n after the stated start). 131 cellular-automaton formula lines hold from a later n than stated, checked by simulation to stage 500 (ca_ranges.json); A286772 lacks parity conditions. Small corrections, not drafted (no batch submission)."
+    },
+    "A253813": {
+      "status": "SUPPORTED_KNOWN",
+      "proof": "Hardin order-18 recurrence without range fails at n=19..27, holds n=28..800; <= 384 states, so it holds for all n > 27. Not drafted yet."
+    }
+  },
+  "critic": "critic (independent subagent)",
+  "critic_model": "sonnet",
+  "reviewer": "reviewer (independent subagent)",
+  "novelty": {
+    "status": "NO_MATCH_IN_SCOPE",
+    "sources_checked": ["oeis offline snapshot 121d610dbf46 (2026-12-03) (DISC-0035-S001, S002)"],
+    "note": "Corrections of existing OEIS entries; the correct forms are partly implied by material already in OEIS (A265382 g.f. in the same entry, A269640 'order 13', siblings A283645-A283647). Not claimed as new.",
+    "evidence": ["DISC-0035-S001", "DISC-0035-S002"],
+    "open": ["Lean formalization not done", "b-files not fetchable (Git LFS)", "55 non-CA fail_late lines mostly offset/parse issues, not checked one by one", "A141135 not recomputable"]
+  }
+}

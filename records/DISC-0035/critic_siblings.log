@@ -1,0 +1,55 @@
+A269635 K= 4 DP=DATA: True order 7 failures n=8..300: 0 [] valid from n= 8
+A269636 K= 5 DP=DATA: True order 7 failures n=8..300: 0 [] valid from n= 8
+A269638 K= 7 DP=DATA: True order 14 failures n=15..300: 0 [] valid from n= 15
+A269639 K= 8 DP=DATA: True order 16 failures n=17..300: 0 [] valid from n= 17
+A283644 sim=DATA(20 terms): True
+  printed: a(n) = 10*a(n-1) + a(n-8) - 10*a(n-9) for n>11.
+  printed recurrence failures (n=10..200) count 191 last failing n = 200  => valid from n = 201
+A283645 sim=DATA(20 terms): True
+  printed: a(n) = 100*a(n-2) + a(n-8) - 100*a(n-10) for n>11.
+  printed recurrence failures (n=10..200) count 3 last failing n = 15  => valid from n = 16
+A283646 sim=DATA(34 terms): True
+  printed: a(n) = a(n-2) + 256*a(n-8) - 256*a(n-10) for n>11.
+  printed recurrence failures (n=10..200) count 3 last failing n = 15  => valid from n = 16
+A283647 sim=DATA(34 terms): True
+  printed: a(n) = 4*a(n-2) + a(n-8) - 4*a(n-10) for n>11.
+  printed recurrence failures (n=10..200) count 3 last failing n = 15  => valid from n = 16
+(C) 尾巴：a(n) 的最後 8 位十進位是否隨 n 固定？
+6 1011101
+7 11001101
+8 101011101
+9 1101001101
+10 10111011101
+11 110011001101
+12 010111011101
+13 010011001101
+14 110111011101
+15 110111001101
+16 110111011101
+17 110111001101
+18 110111011101
+19 110111001101
+20 110111011101
+21 110111001101
+22 110111011101
+23 110111001101
+24 110111011101
+25 110111001101
+尾 8 位在 n=8..200 的不同取值: ['01001101', '01011101', '11001101', '11011101']
+(C2) 前 12 位（左端）在 n=8..30:
+8 101011101
+9 1101001101
+10 10111011101
+11 110011001101
+12 1010111011101
+13 11010011001101
+14 10111011101110
+15 11001101110011
+16 10101110111011
+17 11010011011100
+18 10111011101110
+19 11001100110111
+20 10101110111011
+21 11010011001101
+22 10111011101110
+23 11001101110011

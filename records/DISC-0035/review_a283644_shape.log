@@ -1,0 +1,4 @@
+claim 'a(n) = 8 new digits on the LEFT of a(n-8)' fails at 116 of 185 n in 16..200, e.g. [16, 17, 19, 20, 21, 24, 25, 27]
+claim 'a(n) = a(n-8) followed by 8 digits on the RIGHT' fails at [] (n = 16..200)
+last 8 digits, even n >= 16: ['11011101']  odd n >= 17: ['11001101']
+first 8 digits, even n: ['10101110', '10111011']  odd n: ['11001100', '11001101', '11010011']

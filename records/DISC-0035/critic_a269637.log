@@ -1,0 +1,22 @@
+DATA len 20
+1 DATA 6 adjacent-equal reading 6 seen-before reading 6
+2 DATA 36 adjacent-equal reading 36 seen-before reading 36
+3 DATA 210 adjacent-equal reading 210 seen-before reading 210
+4 DATA 1209 adjacent-equal reading 1209 seen-before reading 1107
+5 DATA 6876 adjacent-equal reading 6876 seen-before reading 4860
+6 DATA 38738 adjacent-equal reading 38738 seen-before reading 16590
+7 DATA 216528 adjacent-equal reading 216528 seen-before reading 42390
+8 DATA 1202353 adjacent reading 1202353
+9 DATA 6639294 adjacent reading 6639294
+DP matches DATA(1..20): True  reachable states at n=400: 42
+printed order10: failures n=11..400: 390 [11, 12, 13, 14, 15] (n=11 fails?) True
+order 10 fit at n=40..: integer False failures in n=11..400: 380 first [11, 12, 13]
+order 11 fit at n=40..: integer False failures in n=12..400: 378 first [12, 13, 14]
+order 12 fit at n=40..: integer False failures in n=13..400: 376 first [13, 14, 15]
+order 13 fit at n=40..: integer True failures in n=14..400: 0 first []
+fit13 [29, -330, 1730, -2815, -9981, 36088, 31192, -161403, -158561, 291970, 583350, 364874, 80630]
+claim13 == fit13: True
+claim13 failures n=14..400: 0
+claim13 failures n=11..13 (預期 n>13 才保證): [11, 12, 13]
+minimal homogeneous order (all n>k) = 13
+minimal order eventually = 13 valid from n= 14
