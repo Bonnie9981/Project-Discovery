@@ -56,3 +56,4 @@
 - **DISC-0031**：關係挖掘改嚴篩選（兩邊沒 g.f.、至少一邊只有猜想）。第三個結果：132-避免排列 marked mesh pattern (0,0,k,0) 的 x 係數 g.f.，證明 A212339（Barker g.f.、Dale 遞迴）與 A212341（Barker g.f.）；A212344/45 由 KRT Theorem 13 得到。審查判四條 SUPPORTED_KNOWN（KRT 閉式解微分一次）。紙上證明，沒有 Lean，不宣稱新。
 - **DISC-0032**：關係挖掘第四批改挑兩邊都沒公式的配對。結果：A336662（Manhattan 格子無接觸路徑）= 2·A189722（一直轉彎的蛇），中點對應證明；並發現 A337353 現有公式下標錯一格。審查判 SUPPORTED_KNOWN（更正＋補證明）。紙上證明，沒有 Lean，不宣稱新。
 - **DISC-0033 新序列第三批**：新增 `discovery/newseq/cyclic.py`（環狀轉移矩陣的跡，Cayley–Hamilton＋2D 項 Berlekamp–Massey 嚴格找遞迴）、`fast_strip.py`（numpy＋質數取餘數的逐欄驗證）、`transfer.local_masks`（只看距離 ≤ 2 的點對）。證明稜柱圖、Möbius 梯、3×n 格子的定位支配集與識別碼個數生成函數，六條新序列草稿。無 Lean；不宣稱新。
+- **2026-12-03 方向檢討＋DISC-0034**：停了五天後跟 ChatGPT、Gemini 檢討（待送 37 條、已送 2 條），決定停止加圖族的新序列，先送 7 條反例／勘誤（使用者電腦 待發布\00_先送這7條，附 PARI 一鍵驗證）。新增 `discovery/arrays/`：Hardin「0/1 陣列避開 3 格圖樣」家族 215 條條目、434 條經驗公式全部用轉移矩陣證明成立，0 條錯；新增 `datascan.py` 全庫比對經驗公式和條目 DATA：277 行對不上（179 行起點寫太早、69 行持續不成立，含 A141135 Barker 猜想確定和資料衝突），待逐條核對。不宣稱新、未做草稿。

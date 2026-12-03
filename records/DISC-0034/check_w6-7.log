@@ -1,0 +1,77 @@
+A207030 w 7 data_ok True ['PROVED'] 0.4
+A207066 w 6 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.1
+A207067 w 7 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.2
+A207109 w 6 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.1
+A207110 w 7 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.2
+A207122 w 7 data_ok True ['PROVED'] 0.3
+A207167 w 6 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.2
+A207168 w 7 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.2
+A207174 w 6 data_ok True ['PROVED', 'PROVED'] 0.1
+A207175 w 7 data_ok True ['PROVED', 'PROVED'] 0.1
+A207246 w 6 data_ok True ['PROVED'] 0.2
+A207257 w 6 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.2
+A207258 w 7 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.5
+A207303 w 6 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.1
+A207304 w 7 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.2
+A207389 w 6 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.1
+A207390 w 7 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.3
+A207401 w 6 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.1
+A207402 w 7 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.2
+A207406 w 6 data_ok True ['PROVED'] 0.1
+A207451 w 6 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.2
+A207452 w 7 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.4
+A207457 w 6 data_ok True ['PROVED', 'PROVED'] 0.1
+A207458 w 7 data_ok True ['PROVED', 'PROVED'] 0.1
+A207471 w 7 data_ok True [] 0.4
+A207491 w 6 data_ok True ['PROVED'] 0.2
+A207513 w 7 data_ok True ['PROVED'] 0.3
+A207593 w 6 data_ok True ['PROVED', 'PROVED'] 0.2
+A207597 w 6 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.2
+A207598 w 7 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.4
+A207681 w 7 data_ok True ['PROVED'] 0.2
+A207701 w 6 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.1
+A207702 w 7 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.4
+A207766 w 6 data_ok True ['numeric_only'] 0.2
+A207772 w 6 data_ok True ['numeric_only'] 0.4
+A207773 w 7 data_ok True [] 0.5
+A207789 w 7 data_ok True ['PROVED'] 0.4
+A207843 w 6 data_ok True ['PROVED'] 0.3
+A207877 w 6 data_ok True ['PROVED'] 0.2
+A207900 w 7 data_ok True [] 0.4
+A207926 w 6 data_ok True ['PROVED'] 0.3
+A207936 w 6 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.2
+A207937 w 7 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.3
+A208016 w 6 data_ok True ['PROVED', 'PROVED'] 0.1
+A208032 w 7 data_ok True ['PROVED'] 0.2
+A208067 w 6 data_ok True ['PROVED', 'PROVED'] 0.1
+A208068 w 7 data_ok True ['PROVED', 'PROVED'] 0.3
+A208071 w 6 data_ok True ['PROVED', 'PROVED'] 0.1
+A208077 w 7 data_ok True [] 0.6
+A208081 w 6 data_ok True ['PROVED', 'PROVED'] 0.2
+A208111 w 6 data_ok True ['PROVED', 'PROVED'] 0.1
+A208121 w 6 data_ok True ['PROVED', 'PROVED'] 0.1
+A208140 w 6 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.1
+A208141 w 7 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.2
+A208167 w 6 data_ok True ['PROVED'] 0.2
+A208285 w 6 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.1
+A208286 w 7 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.3
+A208290 w 6 data_ok True ['PROVED', 'PROVED'] 0.1
+A208291 w 7 data_ok True ['PROVED', 'PROVED'] 0.1
+A208377 w 6 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.1
+A208378 w 7 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.3
+A208382 w 6 data_ok True ['PROVED', 'PROVED'] 0.1
+A208383 w 7 data_ok True ['PROVED', 'PROVED'] 0.1
+A208504 w 6 data_ok True ['PROVED', 'PROVED'] 0.1
+A208505 w 7 data_ok True ['PROVED', 'PROVED'] 0.1
+A208558 w 6 data_ok True ['PROVED', 'PROVED'] 0.1
+A208559 w 7 data_ok True ['PROVED', 'PROVED'] 0.1
+A208692 w 6 data_ok True ['PROVED', 'PROVED'] 0.1
+A208693 w 7 data_ok True ['PROVED', 'PROVED'] 0.2
+A208778 w 6 data_ok True ['PROVED', 'PROVED'] 0.1
+A208779 w 7 data_ok True ['PROVED', 'PROVED'] 0.2
+A208838 w 6 data_ok True ['PROVED'] 0.1
+A208843 w 6 data_ok True ['PROVED', 'PROVED'] 0.1
+A208844 w 7 data_ok True ['PROVED', 'PROVED'] 0.2
+A209223 w 7 data_ok True [] 0.2
+A209648 w 6 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.1
+A209649 w 7 data_ok True ['PROVED', 'PROVED', 'PROVED'] 0.2

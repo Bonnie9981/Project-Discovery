@@ -1,0 +1,30 @@
+{
+  "id": "DISC-0034",
+  "line": "R-003",
+  "title": "Phase 2：驗證 OEIS 經驗公式：Hardin「0/1 陣列避開 3 格圖樣」家族 434 條轉移矩陣證明；全庫經驗公式對照 DATA 的不一致清單",
+  "status": "SUPPORTED_KNOWN",
+  "authors": ["orchestrator"],
+  "created_at": "2026-12-03T09:30:00+00:00",
+  "milestone": false,
+  "lean_theorems": [],
+  "candidates": {
+    "avoid3-family": {
+      "status": "SUPPORTED_KNOWN",
+      "proof": "a(n) = u M^(n-2) 1 over pairs of rows; claimed recurrence q certified by an integer vector identity sum q_i w_{n0-i} = 0 (mod primes with product > 2(1+sum|q_i|)2^(w n0)) plus a(n)=b(n) for n <= nmax; 3 cases by Cayley-Hamilton order bound S+d. 215 entries, 434 formulas, 0 false. No Lean."
+    },
+    "datascan": {
+      "status": "INCONCLUSIVE",
+      "proof": "277 parsed empirical/conjectured formula lines disagree with the entry's own DATA: 179 start-index too early (within DATA), 69 persistent (mostly parser/context; A141135 Barker g.f. conflicts with a(24)), 29 artifacts. Not yet checked one by one."
+    }
+  },
+  "critic": "critic (independent subagent)",
+  "critic_model": "sonnet",
+  "reviewer": "reviewer (independent subagent)",
+  "novelty": {
+    "status": "MATCH_FOUND",
+    "sources_checked": ["oeis offline snapshot 8ee812df7b7b (2026-12-02)"],
+    "note": "The formulas themselves are already in OEIS as Empirical/Conjecture; the transfer-matrix method is standard (Stanley EC1 4.7); A209647 was proved by Robert Israel 2018. Contribution is verification only. Not claimed as new.",
+    "evidence": [],
+    "open": ["b-files are Git LFS pointers, not fetchable from the container", "277-line triage not read one by one"]
+  }
+}

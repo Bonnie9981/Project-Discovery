@@ -1,0 +1,3138 @@
+[
+ {
+  "anum": "A207020",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 6*n^3 + (27/2)*n^2 - (21/2)*n.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   },
+   {
+    "text": "G.f.: 9*x*(1 + 5*x - 2*x^2) / (1 - x)^4.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   },
+   {
+    "text": "a(n) = 4*a(n-1) - 6*a(n-2) + 4*a(n-3) - a(n-4) for n>4.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 9
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.3
+ },
+ {
+  "anum": "A207025",
+  "width": 2,
+  "states": 16,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + a(n-2) - a(n-3) - 4*a(n-4) + 2*a(n-5) + a(n-7) + a(n-9) - a(n-10).",
+    "status": "PROVED",
+    "order": 10,
+    "n_at": 12
+   },
+   {
+    "text": "Empirical g.f.: x*(4 + 8*x - 3*x^3 + 3*x^4 - 3*x^5 + x^6 - x^7 + x^8 - x^9) / ((1 - x)*(1 - 2*x + x^2 - x^3)*(1 + x - x^3)*(1 - x^2 - x^3)). - _Colin Barker_, Feb 17 2018",
+    "status": "PROVED",
+    "order": 10,
+    "n_at": 12
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.0
+ },
+ {
+  "anum": "A207064",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = (3/4)*n^4 + (15/2)*n^3 + (15/4)*n^2 - 3*n.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "G.f.: 9*x*(1 + 4*x - 3*x^2) / (1 - x)^5.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "a(n) = 5*a(n-1) - 10*a(n-2) + 10*a(n-3) - 5*a(n-4) + a(n-5) for n>5.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 11
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207065",
+  "width": 5,
+  "states": 196,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = (7/30)*n^5 + 7*n^4 + (21/2)*n^3 - (56/15)*n.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   },
+   {
+    "text": "G.f.: 14*x*(1 + 8*x - 5*x^2 - 2*x^3) / (1 - x)^6.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   },
+   {
+    "text": "a(n) = 6*a(n-1) - 15*a(n-2) + 20*a(n-3) - 15*a(n-4) + 6*a(n-5) - a(n-6) for n>6.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 13
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207069",
+  "width": 2,
+  "states": 16,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 3*a(n-1) - 2*a(n-2) + 3*a(n-3) - 6*a(n-4) + 3*a(n-7) + a(n-8) - a(n-10).",
+    "status": "PROVED",
+    "order": 10,
+    "n_at": 12
+   },
+   {
+    "text": "Empirical g.f.: x*(4 + 4*x - 4*x^2 - 7*x^3 + x^4 + 3*x^5 + 3*x^6 + x^7 - x^8 - x^9) / ((1 - x)*(1 + x^2 - x^3)*(1 - x - x^3)*(1 - x - 2*x^2 - x^3)). - _Colin Barker_, Feb 17 2018",
+    "status": "PROVED",
+    "order": 10,
+    "n_at": 12
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.0
+ },
+ {
+  "anum": "A207106",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = (4/3)*n^3 + 8*n^2 - (10/3)*n.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   },
+   {
+    "text": "G.f.: 2*x*(3 + 6*x - 5*x^2) / (1 - x)^4.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   },
+   {
+    "text": "a(n) = 4*a(n-1) - 6*a(n-2) + 4*a(n-3) - a(n-4) for n>4.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 9
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.0
+ },
+ {
+  "anum": "A207107",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = (5/12)*n^4 + (13/2)*n^3 + (115/12)*n^2 - (17/2)*n + 1.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "G.f.: x*(9 + 36*x - 44*x^2 + 8*x^3 + x^4) / (1 - x)^5.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "a(n) = 5*a(n-1) - 10*a(n-2) + 10*a(n-3) - 5*a(n-4) + a(n-5) for n>5.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 11
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207108",
+  "width": 5,
+  "states": 169,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = (7/60)*n^5 + (8/3)*n^4 + (185/12)*n^3 + (19/3)*n^2 - (218/15)*n + 3.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   },
+   {
+    "text": "G.f.: x*(13 + 91*x - 142*x^2 + 48*x^3 + 7*x^4 - 3*x^5) / (1 - x)^6.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   },
+   {
+    "text": "a(n) = 6*a(n-1) - 15*a(n-2) + 20*a(n-3) - 15*a(n-4) + 6*a(n-5) - a(n-6) for n>6.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 13
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207118",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) +4*a(n-2) -10*a(n-3) -5*a(n-4) +20*a(n-5) -20*a(n-7) +5*a(n-8) +10*a(n-9) -4*a(n-10) -2*a(n-11) +a(n-12).",
+    "status": "PROVED",
+    "order": 12,
+    "n_at": 14
+   },
+   {
+    "text": "G.f.: x*(6 + 24*x + 6*x^2 + x^3 + 16*x^4 - 4*x^5 - 20*x^6 + 6*x^7 + 10*x^8 - 4*x^9 - 2*x^10 + x^11) / ((1 - x)^7*(1 + x)^5).",
+    "status": "PROVED",
+    "order": 12,
+    "n_at": 14
+   },
+   {
+    "text": "a(n) = (n^6 + 24*n^5 + 208*n^4 + 816*n^3 + 1600*n^2 + 1536*n + 576) / 576 for n even.",
+    "status": "unparsed"
+   },
+   {
+    "text": "a(n) = (n^6 + 24*n^5 + 205*n^4 + 768*n^3 + 1315*n^2 + 936*n + 207) / 576 for n odd.",
+    "status": "unparsed"
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207125",
+  "width": 5,
+  "states": 144,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 9*a(n-1) -33*a(n-2) +124*a(n-3) -540*a(n-4) +1469*a(n-5) -3685*a(n-6) +11988*a(n-7) -25871*a(n-8) +49378*a(n-9) -140046*a(n-10) +244890*a(n-11) -364391*a(n-12) +1026031*a(n-13) -1432346*a(n-14) +1631553*a(n-15) -5342318*a(n-16) +5581642*a(n-17) -4568076*a(n-18) +21467119*a(n-19) -14534975*a(n-20) +7158188*a(n-21) -68838049*a(n-22) +21845322*a(n-23) -1202418*a(n-24) +176672722*a(n-25) -1251197*a(n-26) -21389899*a(n-27) -358454837*a(n-28) -82080698*a(n-29) +52348891*a(n-30) +562385994*a(n-31) +219301460*a(n-32) -67577952*a(n-33) -667860328*a(n-34) -321333520*a(n-35) +55353168*a(n-36) +585709344*a(n-37) +299576016*a(n-38) -33930144*a(n-39) -365057280*a(n-40) -178049664*a(n-41) +17630784*a(n-42) +153436032*a(n-43) +62083584*a(n-44) -7713792*a(n-45) -38257920*a(n-46) -10824192*a(n-47) +2239488*a(n-48) +4478976*a(n-49).",
+    "status": "PROVED",
+    "order": 49,
+    "n_at": 51
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207165",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 9*n^3 + 9*n - 9.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   },
+   {
+    "text": "G.f.: 9*x*(1 + 5*x - x^2 + x^3) / (1 - x)^4.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   },
+   {
+    "text": "a(n) = 4*a(n-1) - 6*a(n-2) + 4*a(n-3) - a(n-4) for n>4.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 9
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207166",
+  "width": 5,
+  "states": 169,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = (13/4)*n^4 + (13/2)*n^3 + (117/4)*n^2 - 26*n.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "G.f.: 13*x*(1 + 8*x - 7*x^2 + 4*x^3) / (1 - x)^5.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "a(n) = 5*a(n-1) - 10*a(n-2) + 10*a(n-3) - 5*a(n-4) + a(n-5) for n>5.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 11
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207170",
+  "width": 2,
+  "states": 16,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) +a(n-2) +3*a(n-3) +a(n-4) -a(n-5) -a(n-6) for n>7.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 14
+   },
+   {
+    "text": "Empirical: 31*a(n) = 114*A002478(n) +133*A002478(n-1) +55*A002478(n) +10*A077961(n) +32*A077961(n-1) -24*A077961(n-2) for n>1. - _R. J. Mathar_, Nov 09 2018",
+    "status": "unparsed"
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.0
+ },
+ {
+  "anum": "A207171",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 9*a(n-3) + 2*a(n-4) + 2*a(n-5) - 12*a(n-6) - 8*a(n-7) + 8*a(n-9) for n>11.",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 21
+   },
+   {
+    "text": "Empirical g.f.: x*(6 + 30*x + 54*x^2 + 117*x^3 + 27*x^4 - 36*x^5 - 203*x^6 - 134*x^7 + 28*x^8 + 120*x^9 + 16*x^10) / (1 - x - 9*x^3 - 2*x^4 - 2*x^5 + 12*x^6 + 8*x^7 - 8*x^9). - _Colin Barker_, Mar 05 2018",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 13
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207172",
+  "width": 4,
+  "states": 64,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 13*a(n-3) + 3*a(n-4) + 3*a(n-5) - 27*a(n-6) - 18*a(n-7) + 27*a(n-9) for n>11.",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 21
+   },
+   {
+    "text": "Empirical g.f.: x*(8 + 56*x + 104*x^2 + 331*x^3 + 153*x^4 - 60*x^5 - 819*x^6 - 828*x^7 - 54*x^8 + 837*x^9 + 324*x^10) / ((1 - x - 13*x^3 - 3*x^4 - 3*x^5 + 27*x^6 + 18*x^7 - 27*x^9)). - _Colin Barker_, Jun 20 2018",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 13
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207173",
+  "width": 5,
+  "states": 100,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 17*a(n-3) + 4*a(n-4) + 4*a(n-5) - 48*a(n-6) - 32*a(n-7) + 64*a(n-9) for n>11.",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 21
+   },
+   {
+    "text": "Empirical g.f.: x*(10 + 90*x + 170*x^2 + 721*x^3 + 544*x^4 - 20*x^5 - 2284*x^6 - 3216*x^7 - 800*x^8 + 3392*x^9 + 2304*x^10) / ((1 - 2*x - 8*x^3)*(1 + x + 2*x^2 - 5*x^3 - 6*x^4 + 8*x^6)). - _Colin Barker_, Jun 20 2018",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 13
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207249",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 4*a(n-2) + 7*a(n-4) + 8*a(n-5) - a(n-8).",
+    "status": "PROVED",
+    "order": 8,
+    "n_at": 10
+   },
+   {
+    "text": "Empirical g.f.: 2*x*(3 + 12*x + 3*x^2 + 11*x^3 + 21*x^4 - 3*x^5 - 3*x^7) / (1 - 2*x - 4*x^2 - 7*x^4 - 8*x^5 + x^8). - _Colin Barker_, Feb 20 2018",
+    "status": "PROVED",
+    "order": 8,
+    "n_at": 10
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207250",
+  "width": 4,
+  "states": 64,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 7*a(n-2) + 2*a(n-3) + 13*a(n-4) + 27*a(n-5) + 8*a(n-6) - 4*a(n-7) - 4*a(n-8) - 2*a(n-9) + a(n-10).",
+    "status": "PROVED",
+    "order": 10,
+    "n_at": 12
+   },
+   {
+    "text": "Empirical g.f.: 4*x*(2 + 12*x + 8*x^2 + 11*x^3 + 38*x^4 + 10*x^5 - 10*x^6 - 6*x^7 - 4*x^8 + 2*x^9) / (1 - 2*x - 7*x^2 - 2*x^3 - 13*x^4 - 27*x^5 - 8*x^6 + 4*x^7 + 4*x^8 + 2*x^9 - x^10). - _Colin Barker_, Jun 21 2018",
+    "status": "PROVED",
+    "order": 10,
+    "n_at": 12
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207255",
+  "width": 4,
+  "states": 100,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = (5/6)*n^4 + (35/3)*n^3 - (5/6)*n^2 - (5/3)*n.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "G.f.: 10*x*(1 + 5*x - 3*x^2 - x^3) / (1 - x)^5.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "a(n) = 5*a(n-1) - 10*a(n-2) + 10*a(n-3) - 5*a(n-4) + a(n-5) for n>5.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 11
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207256",
+  "width": 5,
+  "states": 256,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = (4/15)*n^5 + (32/3)*n^4 + (44/3)*n^3 - (32/3)*n^2 + (16/15)*n.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   },
+   {
+    "text": "G.f.: 16*x*(1 + 10*x - 4*x^2 - 6*x^3 + x^4) / (1 - x)^6.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   },
+   {
+    "text": "a(n) = 6*a(n-1) - 15*a(n-2) + 20*a(n-3) - 15*a(n-4) + 6*a(n-5) - a(n-6) for n>6.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 13
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207265",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 7*a(n-1) -20*a(n-2) +48*a(n-3) -132*a(n-4) +259*a(n-5) -410*a(n-6) +790*a(n-7) -1191*a(n-8) +1369*a(n-9) -2166*a(n-10) +2658*a(n-11) -2175*a(n-12) +3264*a(n-13) -3430*a(n-14) +1780*a(n-15) -3185*a(n-16) +3012*a(n-17) -722*a(n-18) +2246*a(n-19) -1944*a(n-20) -13*a(n-21) -1068*a(n-22) +856*a(n-23) +180*a(n-24) +292*a(n-25) -248*a(n-26) -56*a(n-27) -48*a(n-28) +48*a(n-29) for n>31.",
+    "status": "PROVED",
+    "order": 29,
+    "n_at": 61
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207270",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) +4*a(n-2) +2*a(n-3) -12*a(n-4) -9*a(n-5) +6*a(n-6) +20*a(n-7) +6*a(n-8) -2*a(n-9) -16*a(n-10) -12*a(n-11) -4*a(n-12) +14*a(n-13) +9*a(n-14) +a(n-15) -6*a(n-16) -2*a(n-17) +a(n-19).",
+    "status": "PROVED",
+    "order": 19,
+    "n_at": 21
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207302",
+  "width": 5,
+  "states": 169,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = (8/3)*n^4 + (49/3)*n^3 + (16/3)*n^2 - (43/3)*n + 3.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "G.f.: x*(13 + 104*x - 50*x^2 - 6*x^3 + 3*x^4) / (1 - x)^5.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "a(n) = 5*a(n-1) - 10*a(n-2) + 10*a(n-3) - 5*a(n-4) + a(n-5) for n>5.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 11
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207306",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + a(n-2) + 6*a(n-3) + 4*a(n-4) + a(n-5) - 2*a(n-6) - 2*a(n-7) for n>9.",
+    "status": "PROVED",
+    "order": 7,
+    "n_at": 17
+   },
+   {
+    "text": "Empirical g.f.: x*(6 + 30*x + 56*x^2 + 101*x^3 + 56*x^4 + x^5 - 38*x^6 - 26*x^7 - 2*x^8) / (1 - x - x^2 - 6*x^3 - 4*x^4 - x^5 + 2*x^6 + 2*x^7). - _Colin Barker_, Mar 05 2018",
+    "status": "PROVED",
+    "order": 7,
+    "n_at": 12
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207347",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + a(n-3) - 2*a(n-4) - a(n-5) - a(n-6) for n>7.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 14
+   },
+   {
+    "text": "Empirical g.f.: 6*x*(1 + x)*(1 + 3*x - x^2 + 4*x^3 - x^4 + x^5) / ((1 - x - x^3)*(1 - x - x^2 - x^3)). - _Colin Barker_, Jun 22 2018",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207363",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 2*a(n-2) - 6*a(n-3) + 6*a(n-5) - 2*a(n-6) - 2*a(n-7) + a(n-8).",
+    "status": "PROVED",
+    "order": 8,
+    "n_at": 10
+   },
+   {
+    "text": "G.f.: x*(6 + 24*x + 6*x^2 + 9*x^3 + 6*x^4 - 2*x^5 - 2*x^6 + x^7)/ ((1 - x)^5*(1 + x)^3).",
+    "status": "PROVED",
+    "order": 8,
+    "n_at": 10
+   },
+   {
+    "text": "a(n) = (n^4 + 6*n^3 + 13*n^2 + 12*n + 4) / 4 for n even.",
+    "status": "unparsed"
+   },
+   {
+    "text": "a(n) = (n^4 + 6*n^3 + 11*n^2 + 6*n) / 4 for n odd.",
+    "status": "unparsed"
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207364",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 4*a(n-2) - 10*a(n-3) - 5*a(n-4) + 20*a(n-5) - 20*a(n-7) + 5*a(n-8) + 10*a(n-9) - 4*a(n-10) - 2*a(n-11) + a(n-12).",
+    "status": "PROVED",
+    "order": 12,
+    "n_at": 14
+   },
+   {
+    "text": "Empirical g.f.: x*(9 + 63*x + 54*x^2 + 46*x^3 + 15*x^4 - 19*x^5 - 22*x^6 + 9*x^7 + 10*x^8 - 4*x^9 - 2*x^10 + x^11) / ((1 - x)^7*(1 + x)^5). - _Colin Barker_, Jun 22 2018",
+    "status": "PROVED",
+    "order": 12,
+    "n_at": 14
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207388",
+  "width": 5,
+  "states": 196,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = (2/15)*n^5 + (55/12)*n^4 + (101/6)*n^3 + (5/12)*n^2 - (299/30)*n + 2.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   },
+   {
+    "text": "G.f.: 2*x*(7 + 56*x - 66*x^2 + 6*x^3 + 6*x^4 - x^5) / (1 - x)^6.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   },
+   {
+    "text": "a(n) = 6*a(n-1) - 15*a(n-2) + 20*a(n-3) - 15*a(n-4) + 6*a(n-5) - a(n-6) for n>6.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 13
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207399",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = n^4 + 6*n^3 + 7*n^2 - 6*n + 1.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "G.f.: x*(9 + 36*x - 26*x^2 + 4*x^3 + x^4) / (1 - x)^5.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "a(n) = 5*a(n-1) - 10*a(n-2) + 10*a(n-3) - 5*a(n-4) + a(n-5) for n>5.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 11
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207400",
+  "width": 5,
+  "states": 144,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = (1/3)*n^5 + 3*n^4 + (28/3)*n^3 + 7*n^2 - (29/3)*n + 2.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   },
+   {
+    "text": "G.f.: 2*x*(6 + 36*x - 36*x^2 + 15*x^3 - x^5) / (1 - x)^6.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   },
+   {
+    "text": "a(n) = 6*a(n-1) - 15*a(n-2) + 20*a(n-3) - 15*a(n-4) + 6*a(n-5) - a(n-6) for n>6.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 13
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207415",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 5*a(n-1) -8*a(n-2) +23*a(n-3) -74*a(n-4) +70*a(n-5) -116*a(n-6) +362*a(n-7) -122*a(n-8) +152*a(n-9) -916*a(n-10) -166*a(n-11) +26*a(n-12) +1638*a(n-13) +657*a(n-14) -225*a(n-15) -1890*a(n-16) -895*a(n-17) +372*a(n-18) +1268*a(n-19) +486*a(n-20) -190*a(n-21) -454*a(n-22) -122*a(n-23) +60*a(n-24) +60*a(n-25).",
+    "status": "PROVED",
+    "order": 25,
+    "n_at": 27
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207436",
+  "width": 2,
+  "states": 16,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 4*a(n-1) - 2*a(n-2) - 6*a(n-3) + 4*a(n-4) + 2*a(n-5) - a(n-6) for n > 7.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 14
+   },
+   {
+    "text": "Empirical g.f.: x*(4 - 20*x^2 - 7*x^3 + 24*x^4 + 6*x^5 - 5*x^6) / ((1 - x)*(1 + x)*(1 - 3*x + x^2)*(1 - x - x^2)). - _Colin Barker_, Feb 17 2018",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   },
+   {
+    "text": "Empirical: a(n) = 1 - 2*A033999(n)/5 +2*A000045(n+2) +7*A001906(n+1)/5 -3*A001906(n)/5 for n>1. - _R. J. Mathar_, Nov 09 2018",
+    "status": "unparsed"
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.0
+ },
+ {
+  "anum": "A207437",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 6*a(n-1) - 5*a(n-2) - 22*a(n-3) + 32*a(n-4) + 16*a(n-5) - 35*a(n-6) + 2*a(n-7) + 9*a(n-8) - 2*a(n-9) for n>10.",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 20
+   },
+   {
+    "text": "Empirical g.f.: x*(6 - 78*x^2 - 3*x^3 + 286*x^4 - 23*x^5 - 321*x^6 + 64*x^7 + 87*x^8 - 22*x^9) / ((1 - x)*(1 + x)*(1 - 2*x)*(1 - 4*x + x^2)*(1 + x - x^2)*(1 - x - x^2)). - _Colin Barker_, Jun 22 2018",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 11
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207449",
+  "width": 4,
+  "states": 100,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 10*n^3 + 10*n^2 - 10*n.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   },
+   {
+    "text": "G.f.: 10*x*(1 + 6*x - x^2) / (1 - x)^4.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   },
+   {
+    "text": "a(n) = 4*a(n-1) - 6*a(n-2) + 4*a(n-3) - a(n-4) for n>4.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 9
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207450",
+  "width": 5,
+  "states": 256,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 48*n^3 - 32*n^2.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   },
+   {
+    "text": "G.f.: 16*x*(1 + 12*x + 5*x^2) / (1 - x)^4.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   },
+   {
+    "text": "a(n) = 4*a(n-1) - 6*a(n-2) + 4*a(n-3) - a(n-4) for n>4.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 9
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207454",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 7*a(n-2) + 2*a(n-3) - 4*a(n-4).",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   },
+   {
+    "text": "Empirical g.f.: 6*x*(1 + 5*x + 2*x^2 - 4*x^3) / ((1 + x - x^2)*(1 - 2*x - 4*x^2)). - _Colin Barker_, Mar 05 2018",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.0
+ },
+ {
+  "anum": "A207455",
+  "width": 4,
+  "states": 64,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 10*a(n-2) + 3*a(n-3) - 9*a(n-4).",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   },
+   {
+    "text": "Empirical g.f.: 8*x*(1 + 7*x + 3*x^2 - 9*x^3) / (1 - x - 10*x^2 - 3*x^3 + 9*x^4). - _Colin Barker_, Jun 23 2018",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207456",
+  "width": 5,
+  "states": 100,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 13*a(n-2) + 4*a(n-3) - 16*a(n-4).",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   },
+   {
+    "text": "Empirical g.f.: 10*x*(1 + 9*x + 4*x^2 - 16*x^3) / (1 - x - 13*x^2 - 4*x^3 + 16*x^4). - _Colin Barker_, Jun 23 2018",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207462",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 3*a(n-1) +a(n-2) -4*a(n-3) +11*a(n-4) +15*a(n-5) +4*a(n-6) -23*a(n-7) -17*a(n-8) +4*a(n-9) -7*a(n-10) +a(n-11) +a(n-12).",
+    "status": "PROVED",
+    "order": 12,
+    "n_at": 14
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.0
+ },
+ {
+  "anum": "A207463",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 9*a(n-1) -36*a(n-2) +84*a(n-3) -78*a(n-4) +26*a(n-5) +73*a(n-6) -265*a(n-7) +2209*a(n-8) -5829*a(n-9) +3375*a(n-10) +251*a(n-11) -117*a(n-12) -16643*a(n-13) -36823*a(n-14) +143237*a(n-15) +54901*a(n-16) -60997*a(n-17) -150479*a(n-18) +297239*a(n-19) +258172*a(n-20) -1573218*a(n-21) -2093803*a(n-22) +381335*a(n-23) +5018995*a(n-24) +4849153*a(n-25) -411771*a(n-26) -5472175*a(n-27) -5799032*a(n-28) -1965470*a(n-29) +1329443*a(n-30) +3307749*a(n-31) +2930682*a(n-32) +1635174*a(n-33) -292785*a(n-34) -1200175*a(n-35) -1111888*a(n-36) -432020*a(n-37) +60503*a(n-38) +216919*a(n-39) +166949*a(n-40) +69937*a(n-41) +10171*a(n-42) -12109*a(n-43) -9539*a(n-44) -3713*a(n-45) -286*a(n-46) +286*a(n-47) +144*a(n-48) +24*a(n-49).",
+    "status": "PROVED",
+    "order": 49,
+    "n_at": 52
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207483",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 7*a(n-1) - 13*a(n-2) - 10*a(n-3) + 48*a(n-4) - 16*a(n-5) - 47*a(n-6) + 25*a(n-7) + 13*a(n-8) - 6*a(n-9) for n>10.",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 20
+   },
+   {
+    "text": "Empirical g.f.: x*(6 - 6*x - 92*x^2 + 131*x^3 + 307*x^4 - 425*x^5 - 365*x^6 + 401*x^7 + 131*x^8 - 82*x^9) / ((1 - x)*(1 + x)*(1 - 2*x)*(1 - 3*x + x^2)*(1 - x - x^2)*(1 - x - 3*x^2)). - _Colin Barker_, Mar 05 2018",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 12
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207495",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 5*a(n-1) -2*a(n-2) -14*a(n-3) +6*a(n-4) +8*a(n-5) -a(n-6) -a(n-7) for n>8.",
+    "status": "PROVED",
+    "order": 7,
+    "n_at": 16
+   },
+   {
+    "text": "Empirical g.f.: x*(6 + 6*x - 66*x^2 - 57*x^3 + 119*x^4 + 72*x^5 - 19*x^6 - 11*x^7) / ((1 - x)*(1 - 2*x - x^2)*(1 - 2*x - 5*x^2 + x^4)). - _Colin Barker_, Mar 05 2018",
+    "status": "PROVED",
+    "order": 7,
+    "n_at": 9
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207509",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 2*a(n-3) - 5*a(n-4) + a(n-5) - 4*a(n-6) + 5*a(n-7) - a(n-8) + 2*a(n-9) - a(n-10) for n>11.",
+    "status": "PROVED",
+    "order": 10,
+    "n_at": 22
+   },
+   {
+    "text": "Empirical g.f.: 2*x*(3 + 12*x + 5*x^3 - 7*x^4 - 15*x^5 - 6*x^6 - 16*x^7 + 12*x^8 - 6*x^9 + 2*x^10) / ((1 - x)*(1 - x - x^3)*(1 - x^2 - 3*x^3 - x^4 - x^5 + x^6)). - _Colin Barker_, Mar 05 2018",
+    "status": "PROVED",
+    "order": 10,
+    "n_at": 13
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207521",
+  "width": 5,
+  "states": 256,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 8*a(n-1) -25*a(n-2) +125*a(n-3) -583*a(n-4) +1307*a(n-5) -4302*a(n-6) +15782*a(n-7) -25397*a(n-8) +69323*a(n-9) -231136*a(n-10) +247794*a(n-11) -674877*a(n-12) +2236676*a(n-13) -1286667*a(n-14) +4793434*a(n-15) -15988083*a(n-16) +1881303*a(n-17) -28243884*a(n-18) +87896714*a(n-19) +25605630*a(n-20) +145297683*a(n-21) -373941454*a(n-22) -244932392*a(n-23) -647542757*a(n-24) +1228149444*a(n-25) +1218833067*a(n-26) +2411539146*a(n-27) -3084494449*a(n-28) -4153363899*a(n-29) -7262071975*a(n-30) +5817208512*a(n-31) +10455702949*a(n-32) +17413156138*a(n-33) -7982712423*a(n-34) -20111891835*a(n-35) -33113846402*a(n-36) +7398373630*a(n-37) +30252014861*a(n-38) +49983273603*a(n-39) -3532101870*a(n-40) -36367430451*a(n-41) -60135076604*a(n-42) -1007990935*a(n-43) +35839814696*a(n-44) +58017478336*a(n-45) +2842613375*a(n-46) -29854060929*a(n-47) -45245364315*a(n-48) -1439275298*a(n-49) +21574998415*a(n-50) +28816020001*a(n-51) -831625382*a(n-52) -13625474229*a(n-53) -15130551952*a(n-54) +1832280381*a(n-55) +7366334009*a(n-56) +6584469280*a(n-57) -1490238021*a(n-58) -3272503508*a(n-59) -2359877825*a(n-60) +761834962*a(n-61) +1143626018*a(n-62) +680947060*a(n-63) -271952010*a(n-64) -300089106*a(n-65) -153411906*a(n-66) +70415692*a(n-67) +56512912*a(n-68) +25899544*a(n-69) -13381904*a(n-70) -7191632*a(n-71) -3244896*a(n-72) +1932736*a(n-73) +555104*a(n-74) +294528*a(n-75) -204544*a(n-76) -18560*a(n-77) -21376*a(n-78) +16128*a(n-79) -1024*a(n-80) +1024*a(n-81) -512*a(n-82).",
+    "status": "PROVED",
+    "order": 82,
+    "n_at": 84
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.2
+ },
+ {
+  "anum": "A207559",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 6*a(n-1) - 6*a(n-2) - 21*a(n-3) + 36*a(n-4) + 12*a(n-5) - 39*a(n-6) + 6*a(n-7) + 10*a(n-8) - 3*a(n-9) for n>10.",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 20
+   },
+   {
+    "text": "Empirical g.f.: x*(6 - 88*x^2 + 11*x^3 + 384*x^4 - 128*x^5 - 440*x^6 + 160*x^7 + 120*x^8 - 45*x^9) / ((1 - x)*(1 + x)*(1 - 3*x)*(1 - 3*x + x^2)*(1 + x - x^2)*(1 - x - x^2)). - _Colin Barker_, Mar 05 2018",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 11
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207560",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 7*a(n-1) -2*a(n-2) -73*a(n-3) +95*a(n-4) +258*a(n-5) -429*a(n-6) -357*a(n-7) +730*a(n-8) +125*a(n-9) -499*a(n-10) +70*a(n-11) +106*a(n-12) -30*a(n-13) for n>14.",
+    "status": "PROVED",
+    "order": 13,
+    "n_at": 28
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207584",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + a(n-2) + 4*a(n-3) - 2*a(n-4) - a(n-5) - 8*a(n-6) + a(n-7) - 3*a(n-8) + 3*a(n-9) -2 *a(n-10) - a(n-12) for n>14.",
+    "status": "PROVED",
+    "order": 12,
+    "n_at": 27
+   },
+   {
+    "text": "Empirical g.f.: 2*x*(3 + 15*x + 9*x^2 + 12*x^3 - 12*x^4 - 3*x^5 - 23*x^6 + 18*x^7 - 8*x^8 + 15*x^9 - 12*x^10 + 3*x^11 - 3*x^12 + 2*x^13) / ((1 - x - x^3)*(1 - x^2 - 4*x^3 - 2*x^4 - 2*x^5 + 2*x^6 - x^7 - x^9)). - _Colin Barker_, Mar 05 2018",
+    "status": "PROVED",
+    "order": 12,
+    "n_at": 15
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207590",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 3*a(n-2) for n>4.",
+    "status": "PROVED",
+    "order": 2,
+    "n_at": 7
+   },
+   {
+    "text": "G.f.: 6*x*(1 + 5*x + x^2 - 4*x^3) / (1 - x - 3*x^2).",
+    "status": "PROVED",
+    "order": 2,
+    "n_at": 5
+   },
+   {
+    "text": "a(n) = (2^(1-n)*((1-sqrt(13))^n*(-35+13*sqrt(13)) + (1+sqrt(13))^n*(35+13*sqrt(13)))) / (9*sqrt(13)) for n>2.",
+    "status": "unparsed"
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207591",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 8*a(n-2) + 2*a(n-3) - 10*a(n-4) + 2*a(n-6) for n>8.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 15
+   },
+   {
+    "text": "Empirical g.f.: 9*x*(1 - x)*(1 + 10*x + 18*x^2 - 8*x^3 - 22*x^4 + 2*x^5 + 4*x^6) / (1 - 8*x^2 - 2*x^3 + 10*x^4 - 2*x^6). - _Colin Barker_, Jun 24 2018",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 9
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207592",
+  "width": 5,
+  "states": 169,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = -a(n-1) + 11*a(n-2) + 13*a(n-3) - 18*a(n-4) - 18*a(n-5) + 6*a(n-6) + 4*a(n-7) for n>9.",
+    "status": "PROVED",
+    "order": 7,
+    "n_at": 17
+   },
+   {
+    "text": "Empirical g.f.: 13*x*(1 + 14*x + 26*x^2 - 54*x^3 - 99*x^4 + 66*x^5 + 86*x^6 - 20*x^7 - 16*x^8) / ((1 + x)*(1 - 11*x^2 - 2*x^3 + 20*x^4 - 2*x^5 - 4*x^6)). - _Colin Barker_, Jun 24 2018",
+    "status": "PROVED",
+    "order": 7,
+    "n_at": 10
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.2
+ },
+ {
+  "anum": "A207596",
+  "width": 5,
+  "states": 225,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 30*n^3 + 15*n^2 - 45*n + 15.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   },
+   {
+    "text": "G.f.: 15*x*(1 + 11*x + x^2 - x^3) / (1 - x)^4.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   },
+   {
+    "text": "a(n) = 4*a(n-1) - 6*a(n-2) + 4*a(n-3) - a(n-4) for n>4.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 9
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207600",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) -2*a(n-2) +11*a(n-3) +43*a(n-4) +34*a(n-5) +108*a(n-6) -216*a(n-8) -136*a(n-9) -344*a(n-10) -176*a(n-11) +64*a(n-12) -64*a(n-13) +128*a(n-14).",
+    "status": "PROVED",
+    "order": 14,
+    "n_at": 16
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207656",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 3*a(n-1) - a(n-2) - a(n-3) for n>4.",
+    "status": "PROVED",
+    "order": 3,
+    "n_at": 8
+   },
+   {
+    "text": "G.f.: 6*x*(1 + 3*x - 3*x^2 - 2*x^3) / ((1 - x)*(1 - 2*x - x^2)).",
+    "status": "PROVED",
+    "order": 3,
+    "n_at": 5
+   },
+   {
+    "text": "a(n) = (3/2)*(2 + (1-2*sqrt(2))*(1-sqrt(2))^n + (1+sqrt(2))^n*(1+2*sqrt(2))) for n>1.",
+    "status": "unparsed"
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207678",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) +2*a(n-2) +a(n-3) -12*a(n-4) -3*a(n-5) +27*a(n-7) +8*a(n-8) -2*a(n-9) -33*a(n-10) -15*a(n-11) +19*a(n-13) +23*a(n-14) -4*a(n-15) +a(n-16) -19*a(n-17) +4*a(n-18) -4*a(n-19) +7*a(n-20) -a(n-21) +a(n-22) -a(n-23) for n>28.",
+    "status": "PROVED",
+    "order": 23,
+    "n_at": 52
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207683",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-2) + 6*a(n-3) + 4*a(n-4) - 6*a(n-6) for n>8.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 15
+   },
+   {
+    "text": "Empirical g.f.: 2*x*(3 + 18*x + 33*x^2 + 46*x^3 + 12*x^4 - 19*x^5 - 42*x^6 + 3*x^7) / (1 - x^2 - 6*x^3 - 4*x^4 + 6*x^6). - _Colin Barker_, Mar 05 2018",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 10
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207684",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 12*a(n-3) +12*a(n-4) +4*a(n-5) -54*a(n-6) -70*a(n-7) -34*a(n-8) +148*a(n-9) +164*a(n-10) +54*a(n-11) -237*a(n-12) -184*a(n-13) -12*a(n-14) +234*a(n-15) +87*a(n-16) -22*a(n-17) -126*a(n-18) -36*a(n-19) +19*a(n-20) +32*a(n-21) +14*a(n-22) -2*a(n-24) for n>26.",
+    "status": "PROVED",
+    "order": 24,
+    "n_at": 51
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207689",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + a(n-2) + 3*a(n-3) + a(n-4) - a(n-5) - a(n-6) for n>8.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 15
+   },
+   {
+    "text": "Empirical g.f.: x*(9 + 72*x + 10*x^2 + 48*x^3 - 32*x^4 - 48*x^5 - 10*x^6 + 17*x^7) / ((1 + x^2 - x^3)*(1 - x - 2*x^2 - x^3)). - _Colin Barker_, Jun 25 2018",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 9
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207694",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 3*a(n-3) + 9*a(n-4) for n>7.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 12
+   },
+   {
+    "text": "Empirical g.f.: 2*x*(3 + 15*x + 12*x^2 + 11*x^3 - 11*x^4 - 84*x^5 - 60*x^6) / ((1 + 3*x^2)*(1 - x - 3*x^2)). - _Colin Barker_, Mar 05 2018",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 8
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207700",
+  "width": 5,
+  "states": 225,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 6*a(n-1) - 15*a(n-2) + 20*a(n-3) - 15*a(n-4) + 6*a(n-5) - a(n-6).",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   },
+   {
+    "text": "G.f.: x*(15 + 135*x - 54*x^2 - 30*x^3 + 15*x^4 - x^5) / (1 - x)^6.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   },
+   {
+    "text": "a(n) = (3 - 10*n - 15*n^2 + 44*n^3 + 21*n^4 + 2*n^5) / 3.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207712",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 6*a(n-1) - 4*a(n-2) - 23*a(n-3) + 20*a(n-4) + 28*a(n-5) - 13*a(n-6) - 14*a(n-7) + a(n-9) for n>10.",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 20
+   },
+   {
+    "text": "Empirical g.f.: x*(6 - 78*x^2 - 15*x^3 + 256*x^4 + 100*x^5 - 200*x^6 - 120*x^7 + 6*x^8 + 9*x^9) / ((1 - x)*(1 - x - x^2)*(1 - 2*x - x^2)*(1 - 2*x - 7*x^2 - 2*x^3 + x^4)). - _Colin Barker_, Mar 05 2018",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 11
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207718",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 7*a(n-2) - a(n-3) - 4*a(n-4) + a(n-5).",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "Empirical g.f.: 6*x*(1 + 4*x - 4*x^3 + x^4) / ((1 + x)*(1 - 4*x + x^2)*(1 + x - x^2)). - _Colin Barker_, Mar 05 2018",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207719",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 4*a(n-1) +10*a(n-2) -8*a(n-3) -9*a(n-4) +6*a(n-5).",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "Empirical g.f.: 9*x*(1 - x)*(1 + 6*x + 3*x^2 - 6*x^3) / (1 - 4*x - 10*x^2 + 8*x^3 + 9*x^4 - 6*x^5). - _Colin Barker_, Jun 25 2018",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207724",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 3*a(n-1) - 2*a(n-2) + 3*a(n-3) - 6*a(n-4) + 3*a(n-7) + a(n-8) - a(n-10).",
+    "status": "PROVED",
+    "order": 10,
+    "n_at": 12
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.0
+ },
+ {
+  "anum": "A207725",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 3*a(n-1) - 2*a(n-2) + 3*a(n-3) - 6*a(n-4) + 3*a(n-7) + a(n-8) - a(n-10).",
+    "status": "PROVED",
+    "order": 10,
+    "n_at": 12
+   },
+   {
+    "text": "Empirical g.f.: x*(9 + 54*x - 56*x^2 + 69*x^3 + 51*x^4 - 5*x^5 - 45*x^6 - x^8 - x^9) / ((1 - x)*(1 + x^2 - x^3)*(1 - x - x^3)*(1 - x - 2*x^2 - x^3)). - _Colin Barker_, Jun 25 2018",
+    "status": "PROVED",
+    "order": 10,
+    "n_at": 12
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207730",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 5*a(n-3) + 22*a(n-4) - 24*a(n-5) - 15*a(n-6) - 36*a(n-8) + 27*a(n-9).",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 11
+   },
+   {
+    "text": "Empirical g.f.: x*(6 + 24*x + 6*x^2 - 17*x^3 - 39*x^4 - 51*x^5 - 9*x^6 - 9*x^7 + 27*x^8) / ((1 - 3*x)*(1 + x - x^2)*(1 + x^2)*(1 + 3*x^2 - 9*x^4)). - _Colin Barker_, Mar 05 2018",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 11
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207737",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 8*a(n-1) -11*a(n-2) -12*a(n-3) +13*a(n-4) +4*a(n-5) -a(n-6) for n>7.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 14
+   },
+   {
+    "text": "Empirical g.f.: x*(9 + 9*x - 188*x^2 - 40*x^3 + 235*x^4 + 55*x^5 - 16*x^6) / ((1 - x)*(1 + x)*(1 - 6*x + x^2)*(1 - 2*x - x^2)). - _Colin Barker_, Jun 25 2018",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207747",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 7*a(n-1) - 9*a(n-2) - 32*a(n-3) + 72*a(n-4) + 36*a(n-5) - 147*a(n-6) + 9*a(n-7) + 109*a(n-8) - 28*a(n-9) - 24*a(n-10) + 8*a(n-11) for n>12. Corrected by _Colin Barker_, Mar 06 2018",
+    "status": "unparsed"
+   },
+   {
+    "text": "Empirical g.f.: 2*x*(3 - 3*x - 48*x^2 + 36*x^3 + 273*x^4 - 173*x^5 - 602*x^6 + 305*x^7 + 502*x^8 - 216*x^9 - 120*x^10 + 48*x^11) / ((1 - x)*(1 + x)*(1 - 2*x)*(1 - 3*x + x^2)*(1 + x - x^2)*(1 - x - x^2)*(1 - 2*x - 4*x^2)). - _Colin Barker_, Mar 06 2018",
+    "status": "PROVED",
+    "order": 11,
+    "n_at": 13
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207753",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 4*a(n-2) - 10*a(n-3) - 5*a(n-4) + 20*a(n-5) - 20*a(n-7) + 5*a(n-8) + 10*a(n-9) - 4*a(n-10) - 2*a(n-11) + a(n-12).",
+    "status": "PROVED",
+    "order": 12,
+    "n_at": 14
+   },
+   {
+    "text": "Empirical g.f.: x*(9 + 63*x + 72*x^2 + 126*x^3 + 75*x^4 + 25*x^5 - 20*x^6 + 5*x^7 + 10*x^8 - 4*x^9 - 2*x^10 + x^11) / ((1 - x)^7*(1 + x)^5). - _Colin Barker_, Jun 25 2018",
+    "status": "PROVED",
+    "order": 12,
+    "n_at": 14
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207763",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) +8*a(n-3) +a(n-5) -12*a(n-6) -3*a(n-7) +a(n-8) +10*a(n-9) -2*a(n-10) -3*a(n-12) for n>14.",
+    "status": "PROVED",
+    "order": 12,
+    "n_at": 27
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.0
+ },
+ {
+  "anum": "A207769",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 3*a(n-1) - 2*a(n-2) + a(n-3) - 2*a(n-4) + a(n-6) for n>7.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 14
+   },
+   {
+    "text": "Empirical g.f.: 6*x*(1 + 3*x - 2*x^2 + x^3 + 3*x^4 - x^5 - x^6) / ((1 - x)^2*(1 - x - x^2 - 2*x^3 - x^4)). - _Colin Barker_, Jun 25 2018",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.0
+ },
+ {
+  "anum": "A207770",
+  "width": 4,
+  "states": 100,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 5*a(n-1) -8*a(n-2) +17*a(n-3) -46*a(n-4) +40*a(n-5) -41*a(n-6) +115*a(n-7) -38*a(n-8) +2*a(n-9) -144*a(n-10) -18*a(n-11) +52*a(n-12) +133*a(n-13) +44*a(n-14) -42*a(n-15) -86*a(n-16) -34*a(n-17) +16*a(n-18) +26*a(n-19) +16*a(n-20) -2*a(n-21) -3*a(n-22) -2*a(n-23) -a(n-24) for n>25.",
+    "status": "PROVED",
+    "order": 24,
+    "n_at": 50
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207782",
+  "width": 5,
+  "states": 169,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) +26*a(n-3) +11*a(n-4) +11*a(n-5) -159*a(n-6) -131*a(n-7) -15*a(n-8) +405*a(n-9) +166*a(n-10) -133*a(n-11) -459*a(n-12) +422*a(n-13) -183*a(n-14) -218*a(n-15) -63*a(n-16) +1668*a(n-17) -64*a(n-18) -1008*a(n-19) -555*a(n-20) +963*a(n-21) -269*a(n-22) -127*a(n-23) -263*a(n-24) +742*a(n-25) +360*a(n-26) -571*a(n-27) -218*a(n-28) +176*a(n-29) -105*a(n-30) -307*a(n-31) +2*a(n-32) +187*a(n-33) +39*a(n-34) +15*a(n-35) -8*a(n-36) -19*a(n-37) +2*a(n-38) +14*a(n-39) -6*a(n-41) for n>45.",
+    "status": "PROVED",
+    "order": 41,
+    "n_at": 87
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207809",
+  "width": 4,
+  "states": 100,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) +13*a(n-2) +4*a(n-3) -12*a(n-4) +a(n-5) +a(n-6)",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207840",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 4*a(n-2) + 5*a(n-3) + 2*a(n-4) - a(n-5) + a(n-6) for n>8.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 15
+   },
+   {
+    "text": "Empirical g.f.: 2*x*(3 + 15*x + 6*x^2 - 3*x^3 - 8*x^4 - 5*x^5 + 3*x^6 - 2*x^7) / (1 - x - 4*x^2 - 5*x^3 - 2*x^4 + x^5 - x^6). - _Colin Barker_, Feb 21 2018",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 9
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207846",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + a(n-2) for n>3.",
+    "status": "PROVED",
+    "order": 2,
+    "n_at": 6
+   },
+   {
+    "text": "G.f.: 6*x*(1 + 4*x - x^2) / (1 - 2*x - x^2).",
+    "status": "PROVED",
+    "order": 2,
+    "n_at": 4
+   },
+   {
+    "text": "a(n) = 9*(sqrt(2)*((1-sqrt(2))^n*(1+sqrt(2)) + (-1+sqrt(2))*(1+sqrt(2))^n)) for n>2.",
+    "status": "unparsed"
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.0
+ },
+ {
+  "anum": "A207847",
+  "width": 4,
+  "states": 100,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 6*a(n-2) + a(n-3) - a(n-4) for n>5.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 10
+   },
+   {
+    "text": "Empirical g.f.: 10*x*(1 + 9*x + 8*x^2 - 7*x^3 + x^4) / (1 - x - 6*x^2 - x^3 + x^4). - _Colin Barker_, Jun 25 2018",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207848",
+  "width": 5,
+  "states": 256,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 15*a(n-2) + 4*a(n-3) - 32*a(n-4) - 4*a(n-5) + 15*a(n-6) - a(n-8) for n>9.",
+    "status": "PROVED",
+    "order": 8,
+    "n_at": 18
+   },
+   {
+    "text": "Empirical g.f.: 16*x*(1 + 16*x + 29*x^2 - 68*x^3 - 58*x^4 + 88*x^5 - 5*x^6 - 8*x^7 + x^8) / (1 - 15*x^2 - 4*x^3 + 32*x^4 + 4*x^5 - 15*x^6 + x^8). - _Colin Barker_, Jun 26 2018",
+    "status": "PROVED",
+    "order": 8,
+    "n_at": 10
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207896",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 2*a(n-2) + 2*a(n-3) + a(n-4) + a(n-5) for n>6.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 12
+   },
+   {
+    "text": "Empirical g.f.: 6*x*(1 + 5*x + 6*x^2 + 5*x^3 + 3*x^4 + 2*x^5) / (1 - x - 2*x^2 - 2*x^3 - x^4 - x^5). - _Colin Barker_, Jun 26 2018",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.0
+ },
+ {
+  "anum": "A207924",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 3*a(n-2) + 6*a(n-3) - a(n-4) - a(n-6) for n>8.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 15
+   },
+   {
+    "text": "Empirical g.f.: x*(9 + 63*x - 45*x^2 - 9*x^3 - 125*x^4 + 17*x^5 - 7*x^6 + 17*x^7) / ((1 + x + x^2 - x^3)*(1 - 3*x - x^2 - x^3)). - _Colin Barker_, Mar 06 2018",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 9
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207929",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 2*a(n-3) + a(n-4) for n>5.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 10
+   },
+   {
+    "text": "Empirical g.f.: 6*x*(1 + 4*x - 2*x^3 - x^4) / ((1 + x^2)*(1 - 2*x - x^2)). - _Colin Barker_, Jun 26 2018",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.0
+ },
+ {
+  "anum": "A207935",
+  "width": 5,
+  "states": 196,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 6*a(n-1) - 15*a(n-2) + 20*a(n-3) - 15*a(n-4) + 6*a(n-5) - a(n-6).",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   },
+   {
+    "text": "G.f.: 2*x*(7 + 56*x - 61*x^2 + 9*x^3 + 6*x^4 - x^5) / (1 - x)^6.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   },
+   {
+    "text": "a(n) = (30 - 149*n + 10*n^2 + 250*n^3 + 65*n^4 + 4*n^5) / 15.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207939",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 5*a(n-1) - a(n-2) - 20*a(n-3) + 10*a(n-4) + 28*a(n-5) - 9*a(n-6) - 15*a(n-7) + a(n-8) + 2*a(n-9) for n>10.",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 20
+   },
+   {
+    "text": "Empirical g.f.: x*(6 + 6*x - 76*x^2 - 63*x^3 + 247*x^4 + 189*x^5 - 223*x^6 - 171*x^7 + 29*x^8 + 26*x^9) / ((1 - x)*(1 + x)*(1 - 2*x)*(1 - x - x^2)*(1 - 2*x - 5*x^2 + x^4)). - _Colin Barker_, Mar 06 2018",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 11
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207950",
+  "width": 4,
+  "states": 100,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) +6*a(n-2) -14*a(n-3) -14*a(n-4) +42*a(n-5) +14*a(n-6) -70*a(n-7) +70*a(n-9) -14*a(n-10) -42*a(n-11) +14*a(n-12) +14*a(n-13) -6*a(n-14) -2*a(n-15) +a(n-16).",
+    "status": "PROVED",
+    "order": 16,
+    "n_at": 18
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207961",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + a(n-2) + 7*a(n-3) + 4*a(n-4) - 7*a(n-6) - 6*a(n-7) + 6*a(n-9) + 2*a(n-10) - a(n-11) - a(n-12) for n>13.",
+    "status": "PROVED",
+    "order": 12,
+    "n_at": 26
+   },
+   {
+    "text": "Empirical g.f.: x*(6 + 30*x + 60*x^2 + 101*x^3 + 40*x^4 - 39*x^5 - 125*x^6 - 73*x^7 + 30*x^8 + 94*x^9 + 23*x^10 - 19*x^11 - 15*x^12) / ((1 + x^2 - x^3)*(1 - x - 2*x^2 - 5*x^3 - 3*x^4 + 3*x^5 + 5*x^6 - 2*x^8 - x^9)). - _Colin Barker_, Mar 06 2018",
+    "status": "PROVED",
+    "order": 12,
+    "n_at": 15
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A207963",
+  "width": 5,
+  "states": 196,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) +3*a(n-2) +27*a(n-3) +52*a(n-4) +69*a(n-5) -35*a(n-6) -285*a(n-7) -495*a(n-8) -186*a(n-9) +721*a(n-10) +1173*a(n-11) +105*a(n-12) -1194*a(n-13) -703*a(n-14) +560*a(n-15) +572*a(n-16) -197*a(n-17) -382*a(n-18) -68*a(n-19) +154*a(n-20) +117*a(n-21) -a(n-22) -18*a(n-23) +6*a(n-24) +3*a(n-25) +3*a(n-27) -a(n-29) -a(n-30) -a(n-31) for n>33.",
+    "status": "PROVED",
+    "order": 31,
+    "n_at": 65
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208003",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 6*a(n-1) - 3*a(n-2) - 36*a(n-3) + 54*a(n-4) + 24*a(n-5) - 69*a(n-6) + 12*a(n-7) + 19*a(n-8) - 6*a(n-9) for n>10.",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 20
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208009",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 4*a(n-2) - 10*a(n-3) - 5*a(n-4) + 20*a(n-5) - 20*a(n-7) + 5*a(n-8) + 10*a(n-9) - 4*a(n-10) - 2*a(n-11) + a(n-12).",
+    "status": "PROVED",
+    "order": 12,
+    "n_at": 14
+   },
+   {
+    "text": "Empirical g.f.: x*(9 + 63*x + 63*x^2 + 85*x^3 + 72*x^4 + 74*x^5 - 12*x^6 - 6*x^7 + 15*x^8 - x^9 - 3*x^10 + x^11) / ((1 - x)^7*(1 + x)^5). - _Colin Barker_, Jun 26 2018",
+    "status": "PROVED",
+    "order": 12,
+    "n_at": 14
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208014",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 2*a(n-2) + 10*a(n-3) + 4*a(n-4) - 8*a(n-5) - 16*a(n-6) for n>8.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 15
+   },
+   {
+    "text": "Empirical g.f.: x*(9 + 72*x + 126*x^2 + 364*x^3 + 167*x^4 - 404*x^5 - 714*x^6 - 148*x^7) / ((1 + 2*x^2 - 4*x^3)*(1 - x - 4*x^2 - 4*x^3)). - _Colin Barker_, Jun 26 2018",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 10
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208015",
+  "width": 5,
+  "states": 144,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 23*a(n-3) + 6*a(n-4) + 6*a(n-5) - 108*a(n-6) - 72*a(n-7) + 216*a(n-9) for n>11.",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 21
+   },
+   {
+    "text": "Empirical g.f.: x*(12 + 132*x + 276*x^2 + 1247*x^3 + 625*x^4 - 324*x^5 - 7377*x^6 - 9090*x^7 - 846*x^8 + 17064*x^9 + 7884*x^10) / (1 - x - 23*x^3 - 6*x^4 - 6*x^5 + 108*x^6 + 72*x^7 - 216*x^9). - _Colin Barker_, Jun 26 2018",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 13
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208023",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + a(n-2) + 8*a(n-3) + 4*a(n-4) + 3*a(n-5) - 5*a(n-6) - a(n-7) + a(n-9) for n>10.",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 20
+   },
+   {
+    "text": "Empirical g.f.: x*(6 + 30*x + 60*x^2 + 93*x^3 + 48*x^4 - 3*x^5 - 50*x^6 - 8*x^7 + 6*x^8 + 9*x^9) / (1 - x - x^2 - 8*x^3 - 4*x^4 - 3*x^5 + 5*x^6 + x^7 - x^9). - _Colin Barker_, Mar 06 2018",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 11
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208029",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 11*a(n-2) + 2*a(n-3) - 10*a(n-4).",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   },
+   {
+    "text": "Empirical g.f.: 9*x*(1 - x)*(1 + 8*x + 10*x^2) / (1 - 2*x - 11*x^2 - 2*x^3 + 10*x^4). - _Colin Barker_, Jun 26 2018",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208030",
+  "width": 5,
+  "states": 169,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 3*a(n-1) + 19*a(n-2) - 9*a(n-3) - 42*a(n-4) + 31*a(n-5) + 3*a(n-6) - 4*a(n-7).",
+    "status": "PROVED",
+    "order": 7,
+    "n_at": 9
+   },
+   {
+    "text": "Empirical g.f.: 13*x*(1 + 10*x - x^2 - 38*x^3 + 28*x^4 + 3*x^5 - 4*x^6) / ((1 - x)*(1 - 2*x - 21*x^2 - 12*x^3 + 30*x^4 - x^5 - 4*x^6)). - _Colin Barker_, Jun 26 2018",
+    "status": "PROVED",
+    "order": 7,
+    "n_at": 9
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208035",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 3*a(n-2) + 6*a(n-3) - a(n-4) - a(n-6) for n>7.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 14
+   },
+   {
+    "text": "Empirical g.f.: x*(9 + 63*x + 100*x^2 + 86*x^3 - 17*x^4 - 9*x^5 - 16*x^6) / ((1 + x + x^2 - x^3)*(1 - 3*x - x^2 - x^3)). - _Colin Barker_, Jun 27 2018",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208040",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) +24*a(n-3) +117*a(n-4) +10*a(n-5) +88*a(n-6) -540*a(n-7) -2784*a(n-8) -648*a(n-9) +880*a(n-10) +2080*a(n-11) +11700*a(n-12) +4200*a(n-13) +2000*a(n-15) -10000*a(n-16).",
+    "status": "PROVED",
+    "order": 16,
+    "n_at": 18
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208064",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) - 2*a(n-3) + a(n-4) for n>5.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 10
+   },
+   {
+    "text": "G.f.: 6*x*(1 + 4*x + 2*x^3 - x^4) / ((1 - x)^3*(1 + x)).",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   },
+   {
+    "text": "a(n) = 9*n^2 for n>1 and even.",
+    "status": "unparsed"
+   },
+   {
+    "text": "a(n) = 9*n^2-9 for n>1 and odd.",
+    "status": "unparsed"
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.0
+ },
+ {
+  "anum": "A208065",
+  "width": 4,
+  "states": 100,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 2*a(n-2) - 6*a(n-3) + 6*a(n-5) - 2*a(n-6) - 2*a(n-7) + a(n-8) for n>9.",
+    "status": "PROVED",
+    "order": 8,
+    "n_at": 18
+   },
+   {
+    "text": "G.f.: 2*x*(5 + 40*x + 10*x^2 - 22*x^3 - 12*x^4 - 12*x^5 + 10*x^6 + 10*x^7 - 5*x^8) / ((1 - x)^5*(1 + x)^3).",
+    "status": "PROVED",
+    "order": 8,
+    "n_at": 10
+   },
+   {
+    "text": "a(n) = n^2*(n + 8)^2/4 for n>1 and even.",
+    "status": "unparsed"
+   },
+   {
+    "text": "a(n) = (n - 1)*(n + 1)*(n + 7)*(n + 9)/4 for n>1 and odd.",
+    "status": "unparsed"
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208066",
+  "width": 5,
+  "states": 256,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 2*a(n-2) - 6*a(n-3) + 6*a(n-5) - 2*a(n-6) - 2*a(n-7) + a(n-8) for n>9.",
+    "status": "PROVED",
+    "order": 8,
+    "n_at": 18
+   },
+   {
+    "text": "Empirical g.f.: 16*x*(1 + 14*x + 10*x^2 + 7*x^3 - 3*x^4 - 5*x^5 + 2*x^6 + 2*x^7 - x^8) / ((1 - x)^5*(1 + x)^3). - _Colin Barker_, Jun 27 2018",
+    "status": "PROVED",
+    "order": 8,
+    "n_at": 10
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208070",
+  "width": 5,
+  "states": 144,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 4*a(n-2) + 19*a(n-3) + 10*a(n-4) + 5*a(n-5) - 27*a(n-6) - 2*a(n-7) - 4*a(n-8) + 8*a(n-9) for n>11.",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 21
+   },
+   {
+    "text": "Empirical g.f.: 12*x*(1 + 11*x + 2*x^2 - x^3 - 86*x^4 - 31*x^5 - 51*x^6 + 114*x^7 + 4*x^8 + 24*x^9 - 32*x^10) / ((1 - 2*x - 4*x^2 - 8*x^3)*(1 + x + 2*x^2 - 3*x^3 - x^5 + x^6)). - _Colin Barker_, Jun 27 2018",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 12
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208079",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 5*a(n-1) + 5*a(n-2) - a(n-3).",
+    "status": "PROVED",
+    "order": 3,
+    "n_at": 5
+   },
+   {
+    "text": "G.f.: 9*x*(1 + 4*x - x^2) / ((1 + x)*(1 - 6*x + x^2)).",
+    "status": "PROVED",
+    "order": 3,
+    "n_at": 5
+   },
+   {
+    "text": "a(n) = (9/4)*(2*(-1)^n + (3-2*sqrt(2))^n + (3+2*sqrt(2))^n).",
+    "status": "unparsed"
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208080",
+  "width": 5,
+  "states": 225,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 4*a(n-1) +40*a(n-2) +24*a(n-3) -70*a(n-4) -28*a(n-5) +36*a(n-6) -a(n-8).",
+    "status": "PROVED",
+    "order": 8,
+    "n_at": 10
+   },
+   {
+    "text": "Empirical g.f.: 15*x*(1 - x)*(1 + 12*x + 31*x^2 + 2*x^3 - 25*x^4 + 2*x^5 + x^6) / (1 - 4*x - 40*x^2 - 24*x^3 + 70*x^4 + 28*x^5 - 36*x^6 + x^8). - _Colin Barker_, Jan 20 2018",
+    "status": "PROVED",
+    "order": 8,
+    "n_at": 10
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208103",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 4*a(n-1) - 2*a(n-2) - 6*a(n-3) + 4*a(n-4) + 2*a(n-5) - a(n-6) for n>7.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 14
+   },
+   {
+    "text": "Empirical g.f.: x*(6 + 12*x - 54*x^2 - 33*x^3 + 70*x^4 + 20*x^5 - 15*x^6) / ((1 - x)*(1 + x)*(1 - 3*x + x^2)*(1 - x - x^2)). - _Colin Barker_, Mar 06 2018",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.0
+ },
+ {
+  "anum": "A208104",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 4*a(n-1) - 2*a(n-2) - 6*a(n-3) + 4*a(n-4) + 2*a(n-5) - a(n-6) for n>7.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 14
+   },
+   {
+    "text": "Empirical g.f.: x*(9 + 45*x - 137*x^2 - 99*x^3 + 185*x^4 + 55*x^5 - 40*x^6) / ((1 - x)*(1 + x)*(1 - 3*x + x^2)*(1 - x - x^2)). - _Colin Barker_, Jun 28 2018",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208109",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 8*a(n-3) + 61*a(n-4) - 66*a(n-5) - 48*a(n-6) - 252*a(n-8) + 216*a(n-9).",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 11
+   },
+   {
+    "text": "Empirical g.f.: x*(9 + 63*x + 9*x^2 - 53*x^3 - 114*x^4 - 300*x^5 - 36*x^6 - 36*x^7 + 216*x^8) / ((1 - 2*x - 7*x^2 + 6*x^3)*(1 + 7*x^2 - 12*x^4 - 36*x^6)). - _Colin Barker_, Jun 28 2018",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 11
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208110",
+  "width": 5,
+  "states": 196,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 13*a(n-3) + 166*a(n-4) - 176*a(n-5) - 143*a(n-6) - 1452*a(n-8) + 1331*a(n-9).",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 11
+   },
+   {
+    "text": "Empirical g.f.: x*(14 + 168*x + 14*x^2 - 153*x^3 - 319*x^4 - 1595*x^5 - 121*x^6 - 121*x^7 + 1331*x^8) / ((1 - 2*x - 12*x^2 + 11*x^3)*(1 + 12*x^2 - 22*x^4 - 121*x^6)). - _Colin Barker_, Jun 28 2018",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 11
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208114",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 2*a(n-2) - 6*a(n-3) + 6*a(n-5) - 2*a(n-6) - 2*a(n-7) + a(n-8).",
+    "status": "PROVED",
+    "order": 8,
+    "n_at": 10
+   },
+   {
+    "text": "G.f.: x*(9 + 63*x + 45*x^2 + 67*x^3 + 11*x^4 - 3*x^5 - x^6 + x^7) / ((1 - x)^5*(1 + x)^3).",
+    "status": "PROVED",
+    "order": 8,
+    "n_at": 10
+   },
+   {
+    "text": "a(n) = n^4 + 4*n^3 + 6*n^2 + 4*n + 1 for n even.",
+    "status": "unparsed"
+   },
+   {
+    "text": "a(n) = n^4 + 4*n^3 + 4*n^2 for n odd.",
+    "status": "unparsed"
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208115",
+  "width": 5,
+  "states": 225,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 4*a(n-2) - 10*a(n-3) - 5*a(n-4) + 20*a(n-5) - 20*a(n-7) + 5*a(n-8) + 10*a(n-9) - 4*a(n-10) - 2*a(n-11) + a(n-12).",
+    "status": "PROVED",
+    "order": 12,
+    "n_at": 14
+   },
+   {
+    "text": "Empirical g.f.: x*(15 + 195*x + 315*x^2 + 625*x^3 + 290*x^4 + 34*x^5 - 50*x^6 + 14*x^7 + 7*x^8 - 5*x^9 - x^10 + x^11) / ((1 - x)^7*(1 + x)^5). - _Colin Barker_, Jun 28 2018",
+    "status": "PROVED",
+    "order": 12,
+    "n_at": 14
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208119",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 5*a(n-1) - 10*a(n-2) + 30*a(n-3) - 120*a(n-5) + 160*a(n-6) - 320*a(n-7) + 256*a(n-8).",
+    "status": "PROVED",
+    "order": 8,
+    "n_at": 10
+   },
+   {
+    "text": "Empirical g.f.: x*(9 + 36*x - 90*x^2 + 40*x^3 - 280*x^4 + 96*x^5 - 64*x^6 + 256*x^7) / ((1 - x)*(1 - 2*x)*(1 + 2*x)*(1 - 4*x)*(1 + 2*x^2)*(1 + 8*x^2)). - _Colin Barker_, Jun 28 2018",
+    "status": "PROVED",
+    "order": 8,
+    "n_at": 10
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208138",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = (9/4)*n^4 + (9/2)*n^3 + (9/4)*n^2.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "G.f.: 9*x*(1 + 4*x + x^2) / (1 - x)^5.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "a(n) = 9*(n^2*(1+n)^2) / 4.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208139",
+  "width": 5,
+  "states": 144,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = n^5 + 4*n^4 + 5*n^3 + 2*n^2.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   },
+   {
+    "text": "G.f.: 12*x*(1 + 6*x + 3*x^2) / (1 - x)^6.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   },
+   {
+    "text": "a(n) = 6*a(n-1) - 15*a(n-2) + 20*a(n-3) - 15*a(n-4) + 6*a(n-5) - a(n-6) for n>6. (End)",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 13
+   },
+   {
+    "text": "Sum_{n>=1} 1/a(n) = Pi^2/4 - 19/8.",
+    "status": "unparsed"
+   },
+   {
+    "text": "Sum_{n>=1} (-1)^(n+1)/a(n) = 15/8 - Pi^2/24 - 2*log(2). (End)",
+    "status": "unparsed"
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208283",
+  "width": 4,
+  "states": 100,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = (4/3)*n^4 + 10*n^3 + (2/3)*n^2 - 2*n.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "G.f.: 2*x*(5 + 25*x - 11*x^2 - 3*x^3) / (1 - x)^5.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "a(n) = 5*a(n-1) - 10*a(n-2) + 10*a(n-3) - 5*a(n-4) + a(n-5) for n>5.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 11
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208284",
+  "width": 5,
+  "states": 256,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = (5/6)*n^5 + 9*n^4 + (91/6)*n^3 - 9*n^2.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   },
+   {
+    "text": "G.f.: 4*x*(2 - x)*(2 + 21*x + 6*x^2 - 4*x^3) / (1 - x)^6.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   },
+   {
+    "text": "a(n) = 6*a(n-1) - 15*a(n-2) + 20*a(n-3) - 15*a(n-4) + 6*a(n-5) - a(n-6) for n>6.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 13
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208288",
+  "width": 4,
+  "states": 64,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 3*a(n-1) + 6*a(n-2) - 4*a(n-3) - 2*a(n-4) + a(n-5).",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "Empirical g.f.: 8*x*(1 + 5*x - 3*x^2 - 2*x^3 + x^4) / ((1 + x - x^2)*(1 - 4*x - x^2 + x^3)). - _Colin Barker_, Jun 30 2018",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208289",
+  "width": 5,
+  "states": 100,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 3*a(n-1) + 10*a(n-2) - 2*a(n-3) - 7*a(n-4) + a(n-6).",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   },
+   {
+    "text": "Empirical g.f.: 10*x*(1 + 7*x - x^2 - 6*x^3 + x^5) / (1 - 3*x - 10*x^2 + 2*x^3 + 7*x^4 - x^6). - _Colin Barker_, Jun 30 2018",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 8
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208370",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 19*a(n-2) + 23*a(n-3) - 26*a(n-4) - 38*a(n-5) + 13*a(n-6) + 15*a(n-7) - 4*a(n-8).",
+    "status": "PROVED",
+    "order": 8,
+    "n_at": 10
+   },
+   {
+    "text": "Empirical g.f.: 9*x*(1 + 8*x + 11*x^2 - 16*x^3 - 28*x^4 + 10*x^5 + 15*x^6 - 4*x^7) / ((1 + x)*(1 - 2*x - 17*x^2 - 6*x^3 + 32*x^4 + 6*x^5 - 19*x^6 + 4*x^7)). - _Colin Barker_, Jul 02 2018",
+    "status": "PROVED",
+    "order": 8,
+    "n_at": 10
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208375",
+  "width": 4,
+  "states": 100,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 20*n^2 + 40*n - 60 for n>1.",
+    "status": "PROVED",
+    "order": 3,
+    "n_at": 5
+   },
+   {
+    "text": "G.f.: 10*x*(1 + 7*x - 3*x^2 - x^3) / (1 - x)^3.",
+    "status": "PROVED",
+    "order": 3,
+    "n_at": 5
+   },
+   {
+    "text": "a(n) = 3*a(n-1) - 3*a(n-2) + a(n-3) for n>4.",
+    "status": "PROVED",
+    "order": 3,
+    "n_at": 8
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208376",
+  "width": 5,
+  "states": 256,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 96*n^2 - 32*n - 64 for n>1.",
+    "status": "PROVED",
+    "order": 3,
+    "n_at": 5
+   },
+   {
+    "text": "G.f.: 16*x*(1 + 13*x - x^2 - x^3) / (1 - x)^3.",
+    "status": "PROVED",
+    "order": 3,
+    "n_at": 5
+   },
+   {
+    "text": "a(n) = 3*a(n-1) - 3*a(n-2) + a(n-3) for n>4.",
+    "status": "PROVED",
+    "order": 3,
+    "n_at": 8
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208380",
+  "width": 4,
+  "states": 64,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 4*a(n-2) + 9*a(n-3) + 5*a(n-4) - 2*a(n-5) + 4*a(n-6) for n>8.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 15
+   },
+   {
+    "text": "Empirical g.f.: 4*x*(2 + 14*x + 3*x^2 - 4*x^3 - 31*x^4 - 22*x^5 + 12*x^6 - 16*x^7) / ((1 - 2*x - 4*x^2)*(1 + x + 2*x^2 - x^3 + x^4)). - _Colin Barker_, Jul 02 2018",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 9
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208381",
+  "width": 5,
+  "states": 100,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 4*a(n-2) + 13*a(n-3) + 8*a(n-4) - 3*a(n-5) + 9*a(n-6) for n>8.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 15
+   },
+   {
+    "text": "Empirical g.f.: 2*x*(5 + 45*x + 2*x^2 - 17*x^3 - 210*x^4 - 153*x^5 + 81*x^6 - 162*x^7) / (1 - x - 4*x^2 - 13*x^3 - 8*x^4 + 3*x^5 - 9*x^6). - _Colin Barker_, Jul 02 2018",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 9
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208416",
+  "width": 4,
+  "states": 100,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 4*a(n-1) -10*a(n-3) -15*a(n-4) +40*a(n-5) +19*a(n-6) -25*a(n-7) -60*a(n-8) +32*a(n-9) -10*a(n-10) +29*a(n-11) +28*a(n-12) +43*a(n-13) -83*a(n-14) -24*a(n-15) +4*a(n-16) +30*a(n-17) -13*a(n-18) +20*a(n-19) +a(n-20) -3*a(n-21) -8*a(n-22) +4*a(n-23) -2*a(n-24) -a(n-25) +a(n-27).",
+    "status": "PROVED_CH",
+    "order": 27,
+    "n_at": 229
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208421",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 3*a(n-1) + 7*a(n-2) - 6*a(n-3) - 3*a(n-4) + 2*a(n-5).",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "Empirical g.f.: 9*x*(1 + 6*x - 5*x^2 - 3*x^3 + 2*x^4) / (1 - 3*x - 7*x^2 + 6*x^3 + 3*x^4 - 2*x^5). - _Colin Barker_, Jul 02 2018",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208496",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-2) + 4*a(n-3) + 2*a(n-4) + 2*a(n-5) - 2*a(n-6) + a(n-7) + a(n-9) for n>11.",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 21
+   },
+   {
+    "text": "Empirical g.f.: 2*x*(3 + 18*x + 27*x^2 + 33*x^3 + 9*x^4 + 3*x^5 - 11*x^6 + 12*x^7 + 2*x^8 + 6*x^9 - 2*x^10) / (1 - x^2 - 4*x^3 - 2*x^4 - 2*x^5 + 2*x^6 - x^7 - x^9). - _Colin Barker_, Mar 06 2018",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 12
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208502",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 4*a(n-2) for n>4.",
+    "status": "PROVED",
+    "order": 2,
+    "n_at": 7
+   },
+   {
+    "text": "G.f.: 9*x*(1 + 8*x + x^2 - 14*x^3) / (1 - x - 4*x^2).",
+    "status": "PROVED",
+    "order": 2,
+    "n_at": 5
+   },
+   {
+    "text": "a(n) = (9*2^(-6-n)*((1-sqrt(17))^n*(-109+27*sqrt(17)) + (1+sqrt(17))^n*(109+27*sqrt(17)))) / sqrt(17) for n>2.",
+    "status": "unparsed"
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208503",
+  "width": 5,
+  "states": 169,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 6*a(n-2) - 3*a(n-3) for n>5.",
+    "status": "PROVED",
+    "order": 3,
+    "n_at": 9
+   },
+   {
+    "text": "Empirical g.f.: 13*x*(1 + 12*x - x^2 - 43*x^3 + 19*x^4) / (1 - x - 6*x^2 + 3*x^3). - _Colin Barker_, Jul 03 2018",
+    "status": "PROVED",
+    "order": 3,
+    "n_at": 6
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208551",
+  "width": 4,
+  "states": 100,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 4*a(n-2) - 10*a(n-3) - 5*a(n-4) + 20*a(n-5) - 20*a(n-7) + 5*a(n-8) + 10*a(n-9) - 4*a(n-10) - 2*a(n-11) + a(n-12).",
+    "status": "PROVED",
+    "order": 12,
+    "n_at": 14
+   },
+   {
+    "text": "Empirical g.f.: x*(10 + 80*x + 90*x^2 + 129*x^3 + 60*x^4 + 4*x^5 - 24*x^6 + 6*x^7 + 10*x^8 - 4*x^9 - 2*x^10 + x^11) / ((1 - x)^7*(1 + x)^5). _Colin Barker_, Jul 03 2018",
+    "status": "unparsed"
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208552",
+  "width": 5,
+  "states": 256,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 4*a(n-2) - 10*a(n-3) - 5*a(n-4) + 20*a(n-5) - 20*a(n-7) + 5*a(n-8) + 10*a(n-9) - 4*a(n-10) - 2*a(n-11) + a(n-12).",
+    "status": "PROVED",
+    "order": 12,
+    "n_at": 14
+   },
+   {
+    "text": "Empirical g.f.: x*(16 + 224*x + 432*x^2 + 1089*x^3 + 750*x^4 + 604*x^5 + 90*x^6 + 30*x^7 + 10*x^8 - 4*x^9 - 2*x^10 + x^11) / ((1 - x)^7*(1 + x)^5). - _Colin Barker_, Jul 04 2018",
+    "status": "PROVED",
+    "order": 12,
+    "n_at": 14
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208556",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 3*a(n-1) + 6*a(n-2) - 8*a(n-3).",
+    "status": "PROVED",
+    "order": 3,
+    "n_at": 5
+   },
+   {
+    "text": "G.f.: 9*x*(1 + 6*x - 8*x^2) / ((1 - x)*(1 + 2*x)*(1 - 4*x)).",
+    "status": "PROVED",
+    "order": 3,
+    "n_at": 5
+   },
+   {
+    "text": "a(n) = (2^(n+1) + 1)^2 for n even.",
+    "status": "unparsed"
+   },
+   {
+    "text": "a(n) = (2^(n+1) - 1)^2 for n odd.",
+    "status": "unparsed"
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208557",
+  "width": 5,
+  "states": 144,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 17*a(n-2) + 6*a(n-3) - 36*a(n-4).",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   },
+   {
+    "text": "Empirical g.f.: 12*x*(1 + 11*x + 6*x^2 - 36*x^3) / ((1 + x - 3*x^2)*(1 - 2*x - 12*x^2)). - _Colin Barker_, Jul 04 2018",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208689",
+  "width": 3,
+  "states": 36,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 4*a(n-2) - 3*a(n-3).",
+    "status": "PROVED",
+    "order": 3,
+    "n_at": 5
+   },
+   {
+    "text": "G.f.: 6*x*(1 + 4*x - 3*x^2) / ((1 - 3*x)*(1 + x - x^2)).",
+    "status": "PROVED",
+    "order": 3,
+    "n_at": 5
+   },
+   {
+    "text": "a(n) = 2^(-n)*(5*6^(2+n) + (75-27*sqrt(5))*(-1+sqrt(5))^n + 3*(-1-sqrt(5))^n*(25+9*sqrt(5))) / 55.",
+    "status": "unparsed"
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208690",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 10*a(n-2) + 2*a(n-3) - 10*a(n-4).",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   },
+   {
+    "text": "Empirical g.f.: 9*x*(1 + 8*x + 2*x^2 - 10*x^3) / (1 - x - 10*x^2 - 2*x^3 + 10*x^4). - _Colin Barker_, Jul 05 2018",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208691",
+  "width": 5,
+  "states": 196,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 17*a(n-2) + 4*a(n-3) - 32*a(n-4).",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   },
+   {
+    "text": "Empirical g.f.: 14*x*(1 + 13*x + 4*x^2 - 32*x^3) / (1 - x - 17*x^2 - 4*x^3 + 32*x^4). - _Colin Barker_, Jul 05 2018",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208836",
+  "width": 4,
+  "states": 100,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 7*a(n-1) - 8*a(n-2) - 27*a(n-3) + 45*a(n-4) + 24*a(n-5) - 51*a(n-6) - 3*a(n-7) + 16*a(n-8) - a(n-9) - a(n-10) for n>11.",
+    "status": "PROVED",
+    "order": 10,
+    "n_at": 22
+   },
+   {
+    "text": "Empirical g.f.: x*(10 + 30*x - 338*x^2 - 49*x^3 + 1531*x^4 - 114*x^5 - 1834*x^6 + 200*x^7 + 612*x^8 - 63*x^9 - 41*x^10) / ((1 - x)*(1 + x)*(1 - 3*x + x^2)*(1 + x - x^2)*(1 - x - x^2)*(1 - 4*x - x^2)). - _Colin Barker_, Mar 07 2018",
+    "status": "PROVED",
+    "order": 10,
+    "n_at": 12
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208841",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) +7*a(n-2) -6*a(n-3).",
+    "status": "PROVED",
+    "order": 3,
+    "n_at": 5
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A208842",
+  "width": 5,
+  "states": 196,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 2*a(n-1) + 12*a(n-2) - 11*a(n-3).",
+    "status": "PROVED",
+    "order": 3,
+    "n_at": 5
+   },
+   {
+    "text": "Empirical g.f.: 14*x*(1 + 12*x - 11*x^2) / (1 - 2*x - 12*x^2 + 11*x^3). - _Colin Barker_, Jul 07 2018",
+    "status": "PROVED",
+    "order": 3,
+    "n_at": 5
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A209220",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + a(n-2) + a(n-3) - a(n-4) + a(n-5) - a(n-6) for n > 8.",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 15
+   },
+   {
+    "text": "Empirical g.f.: x*(9 + 72*x + 10*x^2 + 6*x^3 - 44*x^4 + 28*x^5 - 44*x^6 + 17*x^7) / ((1 - 2*x + x^2 - x^3)*(1 + x - x^3)). - _Colin Barker_, Jul 08 2018",
+    "status": "PROVED",
+    "order": 6,
+    "n_at": 9
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A209225",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 4*a(n-3) + 16*a(n-4) for n>7.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 12
+   },
+   {
+    "text": "Empirical g.f.: x*(9 + 72*x + 45*x^2 + 34*x^3 - 160*x^4 - 1008*x^5 - 784*x^6) / ((1 + 4*x^2)*(1 - x - 4*x^2)). - _Colin Barker_, Jul 08 2018",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 8
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A209226",
+  "width": 5,
+  "states": 169,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = a(n-1) + 3*a(n-3) + 39*a(n-4) - 21*a(n-5) - 9*a(n-6) - 54*a(n-8) + 27*a(n-9) for n>12.",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 22
+   },
+   {
+    "text": "Empirical g.f.: x*(13 + 156*x + 65*x^2 + 51*x^3 - 438*x^4 - 5420*x^5 - 2032*x^6 + 3243*x^7 + 960*x^8 + 6855*x^9 + 2793*x^10 - 3078*x^11) / ((1 - x - 6*x^2 + 3*x^3)*(1 + 6*x^2 - 3*x^4 - 9*x^6)). - _Colin Barker_, Jul 09 2018",
+    "status": "PROVED",
+    "order": 9,
+    "n_at": 13
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.2
+ },
+ {
+  "anum": "A209646",
+  "width": 4,
+  "states": 81,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = 9*n^3 + (9/2)*n^2 - (9/2)*n.",
+    "status": "PROVED",
+    "order": 4,
+    "n_at": 6
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ },
+ {
+  "anum": "A209647",
+  "width": 5,
+  "states": 196,
+  "claims": [
+   {
+    "text": "Empirical: a(n) = (7/2)*n^4 + 21*n^3 - (7/2)*n^2 - 7*n.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "G.f.: 14*x*(1 + 9*x - 3*x^2 - x^3) / (1 - x)^5.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 7
+   },
+   {
+    "text": "a(n) = 5*a(n-1) - 10*a(n-2) + 10*a(n-3) - 5*a(n-4) + a(n-5) for n>5.",
+    "status": "PROVED",
+    "order": 5,
+    "n_at": 11
+   },
+   {
+    "text": "Empirical formula (and thus Barker's conjectures) proved by _Robert Israel_, Mar 07 2018: see link.",
+    "status": "unparsed"
+   }
+  ],
+  "data_ok": true,
+  "data_mismatch": [],
+  "sec": 0.1
+ }
+]
