@@ -1,0 +1,1820 @@
+{
+ "stats": {
+  "entries": 11136,
+  "claims": 17340,
+  "parsed": 10241,
+  "contradict": 181
+ },
+ "hits": [
+  {
+   "anum": "A244713",
+   "text": "G.f.: (1 +2*x)*(1 +x +x^2)*(1 +x^3 +x^7) / ((1 -x)^2*(1 +x +x^2 +x^3 +x^4 +x^5 +x^6 +x^7 +x^8 +x^9 +x^10)).",
+   "n": 1,
+   "data": "1",
+   "formula": "4",
+   "nbad": 61,
+   "N": 61,
+   "src": "data"
+  },
+  {
+   "anum": "A246919",
+   "text": "a(n) = 3*a(n-4)-3*a(n-8)+a(n-12) for n>14.",
+   "n": 16,
+   "data": "49",
+   "formula": "45",
+   "nbad": 10,
+   "N": 53,
+   "src": "data"
+  },
+  {
+   "anum": "A247000",
+   "text": "a(n) = a(n-1)+a(n-3)-a(n-4) for n>4.",
+   "n": 7,
+   "data": "10",
+   "formula": "11",
+   "nbad": 23,
+   "N": 30,
+   "src": "data"
+  },
+  {
+   "anum": "A249964",
+   "text": "G.f.: (15 + 1443*x + 22329*x^2 + 96055*x^3 + 145209*x^4 + 81921*x^5 + 15359*x^6 + 549*x^7) / (1 - x)^10.",
+   "n": 1,
+   "data": "15",
+   "formula": "1593",
+   "nbad": 20,
+   "N": 20,
+   "src": "data"
+  },
+  {
+   "anum": "A253687",
+   "text": "Conjecture: a(n) = 2*a(n-1)-a(n-2)+a(n-4)-2*a(n-5)+a(n-6) for n>7. - _Colin Barker_, Jan 09 2015",
+   "n": 9,
+   "data": "167",
+   "formula": "171",
+   "nbad": 42,
+   "N": 50,
+   "src": "data"
+  },
+  {
+   "anum": "A253813",
+   "text": "Empirical: a(n) = 8*a(n-1) -13*a(n-2) -48*a(n-3) +189*a(n-4) -186*a(n-5) -159*a(n-6) +930*a(n-7) -2020*a(n-8) +1910*a(n-9) +440*a(n-10) -3300*a(n-11) +5625*a(n-12) -6150*a(n-13) +3525*a(n-14) -750*a(n-15) -625*a(n-16) +1250*a(n-17) -625*a(n-18)",
+   "n": 19,
+   "data": "10138358665920",
+   "formula": "10138359747400",
+   "nbad": 2,
+   "N": 20,
+   "src": "data"
+  },
+  {
+   "anum": "A254835",
+   "text": "a(n) = 2*a(n-1)-2*a(n-2)+2*a(n-3)-a(n-4) for n>21.",
+   "n": 23,
+   "data": "187",
+   "formula": "189",
+   "nbad": 16,
+   "N": 58,
+   "src": "data"
+  },
+  {
+   "anum": "A261957",
+   "text": "G.f.: (3*x^14+9*x^13-9*x^12-3*x^11-13*x^10-12*x^9-11*x^8-6*x^7-15*x^4-9*x^3-8*x^2-3*x-1) / ((x-1)^2*(x+1)^2*(x^2+1)*(x^4+1)).",
+   "n": 0,
+   "data": "1",
+   "formula": "-1",
+   "nbad": 50,
+   "N": 49,
+   "src": "data"
+  },
+  {
+   "anum": "A262114",
+   "text": "G.f.: x^3*(x^19 +x^18 +x^17 +2*x^16 +2*x^15 +x^14 +2*x^13 +3*x^12 +2*x^11 +x^10 +x^9 +x^8 +3*x^7 +x^5 +2*x^4 +x^3 +x +1) / (x^24 -2*x^12 +1).",
+   "n": 3,
+   "data": "0",
+   "formula": "1",
+   "nbad": 74,
+   "N": 91,
+   "src": "data"
+  },
+  {
+   "anum": "A262115",
+   "text": "G.f.: x^3*(x^39 +x^38 +x^37 +x^36 +2*x^35 +2*x^34 +2*x^33 +x^32 +x^31 +2*x^30 +x^29 +3*x^28 +3*x^27 +4*x^26 +2*x^25 +2*x^24 +x^23 +3*x^22 +2*x^21 +x^20 +x^19 +x^18 +5*x^17 +2*x^15 +x^14 +4*x^13 +2*x^12 +3*x^11 +x^9 +2*x^8 +2*x^6 +x^5 +2*x^4 +x^2 +1) / (x^44 -2*x^22 +1).",
+   "n": 3,
+   "data": "0",
+   "formula": "1",
+   "nbad": 82,
+   "N": 92,
+   "src": "data"
+  },
+  {
+   "anum": "A262147",
+   "text": "G.f.: (3 +13*x +115*x^2 +125*x^3 +19*x^4 +141*x^5 +861*x^6 +371*x^7 +1421*x^8 +931*x^9 +77*x^10 +147*x^11) / ((1 -x)*(1 +x)*(1 -x +x^2)*(1 +x +x^2)*(1 -7*x^3)*(1 +7*x^3)).",
+   "n": 1,
+   "data": "3",
+   "formula": "13",
+   "nbad": 30,
+   "N": 30,
+   "src": "data"
+  },
+  {
+   "anum": "A262148",
+   "text": "G.f.: 56*(1+x+7*x^2+7*x^3+x^4+7*x^5) / ((1-7*x^3)*(1+7*x^3)).",
+   "n": 2,
+   "data": "56",
+   "formula": "392",
+   "nbad": 20,
+   "N": 30,
+   "src": "data"
+  },
+  {
+   "anum": "A265283",
+   "text": "a(n) = a(n-1) + a(n-2) - a(n-3) for n>2.",
+   "n": 4,
+   "data": "6",
+   "formula": "7",
+   "nbad": 62,
+   "N": 65,
+   "src": "data"
+  },
+  {
+   "anum": "A265382",
+   "text": "a(n) = 2*a(n-1) - 2*a(n-2) - a(n-3) + a(n-4) for n>4.",
+   "n": 5,
+   "data": "27",
+   "formula": "10",
+   "nbad": 47,
+   "N": 51,
+   "src": "data"
+  },
+  {
+   "anum": "A266595",
+   "text": "a(n) = 2*a(n-2)-a(n-4) for n>4.",
+   "n": 5,
+   "data": "5",
+   "formula": "8",
+   "nbad": 34,
+   "N": 71,
+   "src": "data"
+  },
+  {
+   "anum": "A266612",
+   "text": "a(n) = 10*a(n-1)+a(n-2)-10*a(n-3) for n>2.",
+   "n": 4,
+   "data": "10100",
+   "formula": "10101",
+   "nbad": 16,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A266794",
+   "text": "a(n) = 2*a(n-2)-a(n-4) for n>7.",
+   "n": 8,
+   "data": "12",
+   "formula": "11",
+   "nbad": 32,
+   "N": 71,
+   "src": "data"
+  },
+  {
+   "anum": "A267156",
+   "text": "a(n) = 10*a(n-1)+a(n-2)-10*a(n-3) for n>4.",
+   "n": 10,
+   "data": "10011111110",
+   "formula": "10011111111",
+   "nbad": 10,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A267157",
+   "text": "a(n) = 2*a(n-1)+a(n-2)-2*a(n-3) for n>4.",
+   "n": 10,
+   "data": "1278",
+   "formula": "1279",
+   "nbad": 24,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A267160",
+   "text": "a(n) = a(n-2)+a(n-4)-a(n-6) for n>11.",
+   "n": 12,
+   "data": "19",
+   "formula": "18",
+   "nbad": 30,
+   "N": 71,
+   "src": "data"
+  },
+  {
+   "anum": "A267186",
+   "text": "a(n) = a(n-1)+a(n-3)-a(n-4) for n>4.",
+   "n": 6,
+   "data": "2",
+   "formula": "3",
+   "nbad": 64,
+   "N": 69,
+   "src": "data"
+  },
+  {
+   "anum": "A267187",
+   "text": "a(n) = a(n-1)+a(n-4)-a(n-5) for n>5.",
+   "n": 8,
+   "data": "2",
+   "formula": "3",
+   "nbad": 64,
+   "N": 71,
+   "src": "data"
+  },
+  {
+   "anum": "A267588",
+   "text": "a(n) = 11*a(n-1)-10*a(n-2) for n>3.",
+   "n": 5,
+   "data": "101001",
+   "formula": "101000",
+   "nbad": 15,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A267589",
+   "text": "a(n) = 3*a(n-1)-2*a(n-2) for n>3.",
+   "n": 5,
+   "data": "41",
+   "formula": "40",
+   "nbad": 29,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A267873",
+   "text": "a(n) = 2*a(n-1)-a(n-2) for n>2.",
+   "n": 4,
+   "data": "9",
+   "formula": "10",
+   "nbad": 59,
+   "N": 62,
+   "src": "data"
+  },
+  {
+   "anum": "A267876",
+   "text": "a(n) = 101*a(n-1)-100*a(n-2) for n>3.",
+   "n": 5,
+   "data": "11111111111",
+   "formula": "11111211111",
+   "nbad": 10,
+   "N": 14,
+   "src": "data"
+  },
+  {
+   "anum": "A267877",
+   "text": "a(n) = 5*a(n-1)-4*a(n-2) for n>3.",
+   "n": 5,
+   "data": "2047",
+   "formula": "2079",
+   "nbad": 20,
+   "N": 24,
+   "src": "data"
+  },
+  {
+   "anum": "A267881",
+   "text": "a(n) = 2*a(n-1)-a(n-2) for n>2.",
+   "n": 5,
+   "data": "11",
+   "formula": "12",
+   "nbad": 58,
+   "N": 62,
+   "src": "data"
+  },
+  {
+   "anum": "A267882",
+   "text": "a(n) = 3*a(n-1)-3*a(n-2)+a(n-3) for n>2.",
+   "n": 5,
+   "data": "30",
+   "formula": "31",
+   "nbad": 45,
+   "N": 49,
+   "src": "data"
+  },
+  {
+   "anum": "A268133",
+   "text": "Empirical g.f.: (1+x-229*x^11-142*x^12-19*x^15) / (1-x-x^2). - _Colin Barker_, Jan 27 2016",
+   "n": 1,
+   "data": "1",
+   "formula": "2",
+   "nbad": 51,
+   "N": 51,
+   "src": "data"
+  },
+  {
+   "anum": "A269637",
+   "text": "Empirical: a(n) = 29*a(n-1) -330*a(n-2) +1730*a(n-3) -2815*a(n-4) -9981*a(n-5) +36088*a(n-6) +31192*a(n-7) -161403*a(n-8) -158561*a(n-9) +291970*a(n-10)",
+   "n": 11,
+   "data": "199677806",
+   "formula": "199034092",
+   "nbad": 10,
+   "N": 20,
+   "src": "data"
+  },
+  {
+   "anum": "A270008",
+   "text": "a(n) = a(n-1)+3*a(n-2)-3*a(n-3)-3*a(n-4)+3*a(n-5)+a(n-6)-a(n-7).",
+   "n": 7,
+   "data": "404",
+   "formula": "403",
+   "nbad": 36,
+   "N": 42,
+   "src": "data"
+  },
+  {
+   "anum": "A270079",
+   "text": "a(n) = a(n-1)+a(n-2)-a(n-3)+a(n-4)-a(n-5)-a(n-6)+a(n-7) for n>10.",
+   "n": 12,
+   "data": "204",
+   "formula": "208",
+   "nbad": 38,
+   "N": 49,
+   "src": "data"
+  },
+  {
+   "anum": "A270082",
+   "text": "a(n) = a(n-2)+a(n-4)-a(n-6) for n>9.",
+   "n": 11,
+   "data": "44",
+   "formula": "48",
+   "nbad": 27,
+   "N": 63,
+   "src": "data"
+  },
+  {
+   "anum": "A270085",
+   "text": "a(n) = a(n-1)+3*a(n-2)-3*a(n-3)-3*a(n-4)+3*a(n-5)+a(n-6)-a(n-7) for n>8.",
+   "n": 10,
+   "data": "714",
+   "formula": "710",
+   "nbad": 33,
+   "N": 42,
+   "src": "data"
+  },
+  {
+   "anum": "A270086",
+   "text": "a(n) = -a(n-1)+2*a(n-2)+2*a(n-3)-a(n-4)-a(n-5) for n>7.",
+   "n": 9,
+   "data": "-287",
+   "formula": "-291",
+   "nbad": 34,
+   "N": 42,
+   "src": "data"
+  },
+  {
+   "anum": "A270088",
+   "text": "a(n) = 7*a(n-1)-14*a(n-2)+8*a(n-3) for n>4.",
+   "n": 5,
+   "data": "3969",
+   "formula": "3897",
+   "nbad": 11,
+   "N": 15,
+   "src": "data"
+  },
+  {
+   "anum": "A270681",
+   "text": "a(n) = a(n-1)+2*a(n-2)-2*a(n-3)-a(n-4)+a(n-5) for n>4.",
+   "n": 6,
+   "data": "60",
+   "formula": "61",
+   "nbad": 44,
+   "N": 49,
+   "src": "data"
+  },
+  {
+   "anum": "A270684",
+   "text": "a(n) = 2*a(n-2)-a(n-4) for n>3.",
+   "n": 5,
+   "data": "8",
+   "formula": "9",
+   "nbad": 32,
+   "N": 67,
+   "src": "data"
+  },
+  {
+   "anum": "A271006",
+   "text": "a(n) = a(n-1)+3*a(n-2)-3*a(n-3)-3*a(n-4)+3*a(n-5)+a(n-6)-a(n-7) for n>9.",
+   "n": 11,
+   "data": "1345",
+   "formula": "1349",
+   "nbad": 32,
+   "N": 42,
+   "src": "data"
+  },
+  {
+   "anum": "A271007",
+   "text": "a(n) = -a(n-1)+2*a(n-2)+2*a(n-3)-a(n-4)-a(n-5) for n>8.",
+   "n": 10,
+   "data": "455",
+   "formula": "459",
+   "nbad": 33,
+   "N": 42,
+   "src": "data"
+  },
+  {
+   "anum": "A271256",
+   "text": "a(n) = -a(n-1)+2*a(n-2)+2*a(n-3)-a(n-4)-a(n-5) for n>7.",
+   "n": 9,
+   "data": "-287",
+   "formula": "-291",
+   "nbad": 34,
+   "N": 42,
+   "src": "data"
+  },
+  {
+   "anum": "A271489",
+   "text": "a(n) = 2*a(n-3) + a(n-6) + a(n-9) for n>8.",
+   "n": 10,
+   "data": "34",
+   "formula": "33",
+   "nbad": 11,
+   "N": 40,
+   "src": "data"
+  },
+  {
+   "anum": "A271648",
+   "text": "a(n) = 7*a(n-1)-21*a(n-2)+35*a(n-3)-35*a(n-4)+21*a(n-5)-7*a(n-6)+a(n-7) for n>6.",
+   "n": 8,
+   "data": "3957717",
+   "formula": "3957716",
+   "nbad": 14,
+   "N": 21,
+   "src": "data"
+  },
+  {
+   "anum": "A272564",
+   "text": "a(n) = 3*a(n-2)-3*a(n-4)+a(n-6) for n>5.",
+   "n": 7,
+   "data": "208",
+   "formula": "212",
+   "nbad": 44,
+   "N": 50,
+   "src": "data"
+  },
+  {
+   "anum": "A272566",
+   "text": "a(n) = a(n-1)+3*a(n-2)-3*a(n-3)-3*a(n-4)+3*a(n-5)+a(n-6)-a(n-7) for n>9.",
+   "n": 11,
+   "data": "1346",
+   "formula": "1350",
+   "nbad": 32,
+   "N": 42,
+   "src": "data"
+  },
+  {
+   "anum": "A272567",
+   "text": "a(n) = -a(n-1)+2*a(n-2)+2*a(n-3)-a(n-4)-a(n-5) for n>4.",
+   "n": 6,
+   "data": "183",
+   "formula": "187",
+   "nbad": 35,
+   "N": 42,
+   "src": "data"
+  },
+  {
+   "anum": "A273309",
+   "text": "a(n) = 2*a(n-1)-2*a(n-3)+a(n-4) for n>3.",
+   "n": 5,
+   "data": "112",
+   "formula": "116",
+   "nbad": 42,
+   "N": 46,
+   "src": "data"
+  },
+  {
+   "anum": "A273312",
+   "text": "a(n) = a(n-1)+a(n-2)-a(n-3) for n>2.",
+   "n": 4,
+   "data": "39",
+   "formula": "43",
+   "nbad": 50,
+   "N": 53,
+   "src": "data"
+  },
+  {
+   "anum": "A274099",
+   "text": "Empirical g.f.: (1 -5*x +15*x^2 -30*x^3 +54*x^4 -77*x^5 +109*x^6 -128*x^7 +150*x^8 -148*x^9 +150*x^10 -128*x^11 +109*x^12 -77*x^13 +54*x^14 -30*x^15 +15*x^16 -5*x^17 +x^18) / ((1 -x)^7*(1 +x^2)^3*(1 +x +x^2)*(1 +x^4)). - _Colin Barker_, Jun 12 2016",
+   "n": 2,
+   "data": "1",
+   "formula": "3",
+   "nbad": 37,
+   "N": 38,
+   "src": "data"
+  },
+  {
+   "anum": "A274233",
+   "text": "Empirical g.f.: (1-3*x+6*x^2-7*x^3+9*x^4-7*x^5+6*x^6-3*x^7+x^8) / ((1-x)^5*(1+x^2)*(1+x+x^2)).",
+   "n": 2,
+   "data": "1",
+   "formula": "3",
+   "nbad": 43,
+   "N": 44,
+   "src": "data"
+  },
+  {
+   "anum": "A276706",
+   "text": "a(n) = a(n-1)+a(n-2)-a(n-3) for n>3.",
+   "n": 5,
+   "data": "6",
+   "formula": "7",
+   "nbad": 56,
+   "N": 60,
+   "src": "data"
+  },
+  {
+   "anum": "A278664",
+   "text": "a(n) = a(n-1) + 10000*a(n-4) - 10000*a(n-5) for n>7.",
+   "n": 10,
+   "data": "11001110100",
+   "formula": "11001100100",
+   "nbad": 10,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A278665",
+   "text": "a(n) = 10*a(n-1) + a(n-4) - 10*a(n-5) for n>7.",
+   "n": 10,
+   "data": "101110011",
+   "formula": "100110011",
+   "nbad": 12,
+   "N": 21,
+   "src": "data"
+  },
+  {
+   "anum": "A278666",
+   "text": "a(n) = a(n-1) + 16*a(n-4) - 16*a(n-5) for n>7.",
+   "n": 10,
+   "data": "1652",
+   "formula": "1636",
+   "nbad": 23,
+   "N": 32,
+   "src": "data"
+  },
+  {
+   "anum": "A278667",
+   "text": "a(n) = 2*a(n-1) + a(n-4) - 2*a(n-5) for n>7.",
+   "n": 10,
+   "data": "371",
+   "formula": "307",
+   "nbad": 25,
+   "N": 34,
+   "src": "data"
+  },
+  {
+   "anum": "A279498",
+   "text": "a(n) = a(n-2) + 10000*a(n-4) - 10000*a(n-6) for n>6.",
+   "n": 10,
+   "data": "10111010101",
+   "formula": "10111011101",
+   "nbad": 8,
+   "N": 25,
+   "src": "data"
+  },
+  {
+   "anum": "A279499",
+   "text": "a(n) = 100*a(n-2) + a(n-4) - 100*a(n-6) for n>6.",
+   "n": 10,
+   "data": "10101011101",
+   "formula": "10111011101",
+   "nbad": 8,
+   "N": 25,
+   "src": "data"
+  },
+  {
+   "anum": "A279500",
+   "text": "a(n) = a(n-2) + 16*a(n-4) - 16*a(n-6) for n>6.",
+   "n": 10,
+   "data": "1493",
+   "formula": "1501",
+   "nbad": 17,
+   "N": 42,
+   "src": "data"
+  },
+  {
+   "anum": "A279501",
+   "text": "a(n) = 4*a(n-2) + a(n-4) - 4*a(n-6) for n>6.",
+   "n": 10,
+   "data": "1373",
+   "formula": "1501",
+   "nbad": 17,
+   "N": 42,
+   "src": "data"
+  },
+  {
+   "anum": "A279873",
+   "text": "a(n) = a(n-2) + 10000*a(n-4) - 10000*a(n-6) for n>10.",
+   "n": 12,
+   "data": "1000000000000",
+   "formula": "1000000010000",
+   "nbad": 2,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A279874",
+   "text": "a(n) = 100*a(n-2) + a(n-4) - 100*a(n-6) for n>10.",
+   "n": 12,
+   "data": "1",
+   "formula": "100000001",
+   "nbad": 4,
+   "N": 24,
+   "src": "data"
+  },
+  {
+   "anum": "A279875",
+   "text": "a(n) = a(n-2) + 16*a(n-4) - 16*a(n-6) for n>10.",
+   "n": 12,
+   "data": "4096",
+   "formula": "4112",
+   "nbad": 6,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A279876",
+   "text": "a(n) = 4*a(n-2) + a(n-4) - 4*a(n-6) for n>10.",
+   "n": 12,
+   "data": "1",
+   "formula": "257",
+   "nbad": 8,
+   "N": 40,
+   "src": "data"
+  },
+  {
+   "anum": "A279877",
+   "text": "a(n) = 111*a(n-2)-1110*a(n-4)+1000*a(n-6) for n>6.",
+   "n": 8,
+   "data": "11111",
+   "formula": "10111",
+   "nbad": 8,
+   "N": 22,
+   "src": "data"
+  },
+  {
+   "anum": "A279878",
+   "text": "a(n) = 111*a(n-2)-1110*a(n-4)+1000*a(n-6) for n>6.",
+   "n": 8,
+   "data": "111110000",
+   "formula": "111010000",
+   "nbad": 8,
+   "N": 22,
+   "src": "data"
+  },
+  {
+   "anum": "A279879",
+   "text": "a(n) = 7*a(n-2)-14*a(n-4)+8*a(n-6) for n>6.",
+   "n": 8,
+   "data": "31",
+   "formula": "23",
+   "nbad": 15,
+   "N": 36,
+   "src": "data"
+  },
+  {
+   "anum": "A279880",
+   "text": "a(n) = 7*a(n-2)-14*a(n-4)+8*a(n-6) for n>6.",
+   "n": 8,
+   "data": "496",
+   "formula": "464",
+   "nbad": 15,
+   "N": 36,
+   "src": "data"
+  },
+  {
+   "anum": "A280227",
+   "text": "Empirical g.f.: x^2*(1 - x)*(1 + x)*(2 - x - 2*x^2 - x^3) / (1 - x - x^2)^2. - _Colin Barker_, Feb 13 2019",
+   "n": 2,
+   "data": "4",
+   "formula": "2",
+   "nbad": 35,
+   "N": 36,
+   "src": "data"
+  },
+  {
+   "anum": "A280371",
+   "text": "a(n) = 10000*a(n-4) for n>3.",
+   "n": 5,
+   "data": "101000",
+   "formula": "100000",
+   "nbad": 13,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A280373",
+   "text": "a(n) = 16*a(n-4) for n>3.",
+   "n": 5,
+   "data": "40",
+   "formula": "32",
+   "nbad": 23,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A280606",
+   "text": "a(n) = a(n-1) + 100*a(n-2) - 100*a(n-3) for n>4.",
+   "n": 6,
+   "data": "1000001",
+   "formula": "1000101",
+   "nbad": 14,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A280607",
+   "text": "a(n) = 10*a(n-1) + a(n-2) - 10*a(n-3) for n>4.",
+   "n": 6,
+   "data": "1000001",
+   "formula": "1010001",
+   "nbad": 14,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A280608",
+   "text": "a(n) = a(n-1) + 4*a(n-2) - 4*a(n-3) for n>4.",
+   "n": 6,
+   "data": "65",
+   "formula": "69",
+   "nbad": 28,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A280610",
+   "text": "a(n) = 2*a(n-1) + a(n-2) - 2*a(n-3) for n>4.",
+   "n": 6,
+   "data": "65",
+   "formula": "81",
+   "nbad": 28,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A281146",
+   "text": "a(n) = 10*a(n-1) + a(n-2) - 10*a(n-3) for n>2.",
+   "n": 4,
+   "data": "10100",
+   "formula": "10000",
+   "nbad": 16,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A282411",
+   "text": "a(n) = 101*a(n-2) - 100*a(n-4) for n>3.",
+   "n": 5,
+   "data": "0",
+   "formula": "-100",
+   "nbad": 11,
+   "N": 25,
+   "src": "data"
+  },
+  {
+   "anum": "A282412",
+   "text": "a(n) = 101*a(n-2) - 100*a(n-4) for n>3.",
+   "n": 5,
+   "data": "0",
+   "formula": "-1000",
+   "nbad": 11,
+   "N": 25,
+   "src": "data"
+  },
+  {
+   "anum": "A282413",
+   "text": "a(n) = 5*a(n-2) - 4*a(n-4) for n>3.",
+   "n": 5,
+   "data": "0",
+   "formula": "-4",
+   "nbad": 19,
+   "N": 41,
+   "src": "data"
+  },
+  {
+   "anum": "A282414",
+   "text": "a(n) = 5*a(n-2) - 4*a(n-4) for n>3.",
+   "n": 5,
+   "data": "0",
+   "formula": "-8",
+   "nbad": 19,
+   "N": 41,
+   "src": "data"
+  },
+  {
+   "anum": "A282482",
+   "text": "a(n) = a(n-2) + 10000*a(n-4) - 10000*a(n-6) for n>6.",
+   "n": 10,
+   "data": "11000111011",
+   "formula": "11000110011",
+   "nbad": 5,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A282483",
+   "text": "a(n) = 100*a(n-2) + a(n-4) - 100*a(n-6) for n>6.",
+   "n": 10,
+   "data": "11011100011",
+   "formula": "11001100011",
+   "nbad": 5,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A282484",
+   "text": "a(n) = a(n-2) + 16*a(n-4) - 16*a(n-6) for n>6.",
+   "n": 10,
+   "data": "1595",
+   "formula": "1587",
+   "nbad": 12,
+   "N": 32,
+   "src": "data"
+  },
+  {
+   "anum": "A282485",
+   "text": "a(n) = 4*a(n-2) + a(n-4) - 4*a(n-6) for n>6.",
+   "n": 10,
+   "data": "1763",
+   "formula": "1635",
+   "nbad": 12,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A282652",
+   "text": "a(n) = a(n-2) + 10000*a(n-4) - 10000*a(n-6) for n>5.",
+   "n": 7,
+   "data": "1000100",
+   "formula": "1000000",
+   "nbad": 7,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A282653",
+   "text": "a(n) = 100*a(n-2) + a(n-4) - 100*a(n-6) for n>5.",
+   "n": 7,
+   "data": "100010",
+   "formula": "10",
+   "nbad": 7,
+   "N": 20,
+   "src": "data"
+  },
+  {
+   "anum": "A282654",
+   "text": "a(n) = a(n-2) + 16*a(n-4) - 16*a(n-6) for n>5.",
+   "n": 7,
+   "data": "68",
+   "formula": "64",
+   "nbad": 14,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A282655",
+   "text": "a(n) = 4*a(n-2) + a(n-4) - 4*a(n-6) for n>5.",
+   "n": 7,
+   "data": "34",
+   "formula": "2",
+   "nbad": 14,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A282800",
+   "text": "a(n) = 101*a(n-2) - 100*a(n-4) for n>3.",
+   "n": 5,
+   "data": "10100",
+   "formula": "10000",
+   "nbad": 8,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A282801",
+   "text": "a(n) = 101*a(n-2) - 100*a(n-4) for n>3.",
+   "n": 5,
+   "data": "1010",
+   "formula": "10",
+   "nbad": 8,
+   "N": 20,
+   "src": "data"
+  },
+  {
+   "anum": "A282802",
+   "text": "a(n) = 5*a(n-2) - 4*a(n-4) for n>3.",
+   "n": 5,
+   "data": "20",
+   "formula": "16",
+   "nbad": 15,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A282826",
+   "text": "a(n) = a(n-2) + 100000000*a(n-8) - 100000000*a(n-10) for n>15.",
+   "n": 17,
+   "data": "111110110001100",
+   "formula": "111110110101100",
+   "nbad": 3,
+   "N": 22,
+   "src": "data"
+  },
+  {
+   "anum": "A282827",
+   "text": "a(n) = 100*a(n-2) + a(n-8) - 100*a(n-10) for n>15.",
+   "n": 17,
+   "data": "1100011011111000",
+   "formula": "1101011011111000",
+   "nbad": 2,
+   "N": 20,
+   "src": "data"
+  },
+  {
+   "anum": "A282828",
+   "text": "a(n) = a(n-2) + 256*a(n-8) - 256*a(n-10) for n>15.",
+   "n": 17,
+   "data": "32140",
+   "formula": "32172",
+   "nbad": 10,
+   "N": 35,
+   "src": "data"
+  },
+  {
+   "anum": "A282829",
+   "text": "a(n) = 4*a(n-2) + a(n-8) - 4*a(n-10) for n>15.",
+   "n": 17,
+   "data": "50936",
+   "formula": "55032",
+   "nbad": 9,
+   "N": 34,
+   "src": "data"
+  },
+  {
+   "anum": "A282871",
+   "text": "a(n) = a(n-1) + 100*a(n-2) - 100*a(n-3) for n>4.",
+   "n": 6,
+   "data": "111110",
+   "formula": "111010",
+   "nbad": 16,
+   "N": 21,
+   "src": "data"
+  },
+  {
+   "anum": "A282915",
+   "text": "a(n) = a(n-2) + 10000*a(n-4) - 10000*a(n-6) for n>6.",
+   "n": 10,
+   "data": "111000100",
+   "formula": "111001100",
+   "nbad": 7,
+   "N": 22,
+   "src": "data"
+  },
+  {
+   "anum": "A282916",
+   "text": "a(n) = 100*a(n-2) + a(n-4) - 100*a(n-6) for n>6.",
+   "n": 10,
+   "data": "100011100",
+   "formula": "110011100",
+   "nbad": 6,
+   "N": 20,
+   "src": "data"
+  },
+  {
+   "anum": "A282917",
+   "text": "a(n) = a(n-2) + 16*a(n-4) - 16*a(n-6) for n>6.",
+   "n": 10,
+   "data": "452",
+   "formula": "460",
+   "nbad": 13,
+   "N": 35,
+   "src": "data"
+  },
+  {
+   "anum": "A282918",
+   "text": "a(n) = 4*a(n-2) + a(n-4) - 4*a(n-6) for n>6.",
+   "n": 10,
+   "data": "284",
+   "formula": "412",
+   "nbad": 13,
+   "N": 34,
+   "src": "data"
+  },
+  {
+   "anum": "A283348",
+   "text": "a(n) = 10*a(n-1) + a(n-2) - 10*a(n-3) for n>4.",
+   "n": 6,
+   "data": "111110",
+   "formula": "101110",
+   "nbad": 15,
+   "N": 20,
+   "src": "data"
+  },
+  {
+   "anum": "A283349",
+   "text": "a(n) = a(n-1) + 4*a(n-2) - 4*a(n-3) for n>4.",
+   "n": 6,
+   "data": "62",
+   "formula": "58",
+   "nbad": 29,
+   "N": 34,
+   "src": "data"
+  },
+  {
+   "anum": "A283350",
+   "text": "a(n) = 2*a(n-1) + a(n-2) - 2*a(n-3) for n>4.",
+   "n": 6,
+   "data": "62",
+   "formula": "46",
+   "nbad": 28,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A283355",
+   "text": "a(n) = a(n-1) + 100*a(n-2) - 100*a(n-3) for n>5.",
+   "n": 7,
+   "data": "10111110",
+   "formula": "10111010",
+   "nbad": 13,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A283356",
+   "text": "a(n) = 10*a(n-1) + a(n-2) - 10*a(n-3) for n>5.",
+   "n": 7,
+   "data": "1111101",
+   "formula": "1011101",
+   "nbad": 14,
+   "N": 20,
+   "src": "data"
+  },
+  {
+   "anum": "A283357",
+   "text": "a(n) = a(n-1) + 4*a(n-2) - 4*a(n-3) for n>5.",
+   "n": 7,
+   "data": "190",
+   "formula": "186",
+   "nbad": 27,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A283358",
+   "text": "a(n) = 2*a(n-1) + a(n-2) - 2*a(n-3) for n>5.",
+   "n": 7,
+   "data": "125",
+   "formula": "93",
+   "nbad": 27,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A283644",
+   "text": "G.f.: (1 + x + x^2 - 99*x^3 + x^4 - 99*x^5 - 9999*x^6 + 1009901*x^7 - 100*x^9 - 10000*x^10 + 1010000*x^11 - 100000000*x^12) / ((1 - x)*(1 + x)*(1 - 10*x)*(1 + x^2)*(1 + x^4)).",
+   "n": 2,
+   "data": "101",
+   "formula": "111",
+   "nbad": 18,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A283644",
+   "text": "a(n) = 10*a(n-1) + a(n-8) - 10*a(n-9) for n>11.",
+   "n": 12,
+   "data": "1010111011101",
+   "formula": "1100110010101",
+   "nbad": 8,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A283645",
+   "text": "a(n) = 100*a(n-2) + a(n-8) - 100*a(n-10) for n>11.",
+   "n": 15,
+   "data": "1011001110110011",
+   "formula": "1011001100110011",
+   "nbad": 3,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A283646",
+   "text": "a(n) = a(n-2) + 256*a(n-8) - 256*a(n-10) for n>11.",
+   "n": 15,
+   "data": "52685",
+   "formula": "52429",
+   "nbad": 10,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A283647",
+   "text": "a(n) = 4*a(n-2) + a(n-8) - 4*a(n-10) for n>11.",
+   "n": 15,
+   "data": "46003",
+   "formula": "45875",
+   "nbad": 10,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A283712",
+   "text": "a(n) = a(n-1) + 10000*a(n-4) - 10000*a(n-5) for n>4.",
+   "n": 6,
+   "data": "1011101",
+   "formula": "1010101",
+   "nbad": 14,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A283713",
+   "text": "a(n) = 10*a(n-1) + a(n-4) - 10*a(n-5) for n>4.",
+   "n": 6,
+   "data": "1011101",
+   "formula": "1010101",
+   "nbad": 14,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A283752",
+   "text": "a(n) = a(n-1) + 16*a(n-4) - 16*a(n-5) for n>4.",
+   "n": 6,
+   "data": "93",
+   "formula": "85",
+   "nbad": 28,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A283905",
+   "text": "a(n) = 2*a(n-1) + a(n-4) - 2*a(n-5) for n>4.",
+   "n": 6,
+   "data": "93",
+   "formula": "85",
+   "nbad": 28,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A284076",
+   "text": "Empirical g.f.: x^2*(-1 +3*x -3*x^2 +7*x^3 +30*x^4 +32*x^5 +12*x^6)/ (6*x^4+7*x^3+x^2+3*x-1)^3 . - _R. J. Mathar_, Mar 21 2017",
+   "n": 2,
+   "data": "0",
+   "formula": "1",
+   "nbad": 23,
+   "N": 24,
+   "src": "data"
+  },
+  {
+   "anum": "A284175",
+   "text": "a(n) = a(n-2) + 100000000*a(n-8) - 100000000*a(n-10) for n>14.",
+   "n": 17,
+   "data": "101010101000",
+   "formula": "100010101000",
+   "nbad": 3,
+   "N": 22,
+   "src": "data"
+  },
+  {
+   "anum": "A284176",
+   "text": "a(n) = 100*a(n-2) + a(n-8) - 100*a(n-10) for n>14.",
+   "n": 17,
+   "data": "101010101000000",
+   "formula": "101010001000000",
+   "nbad": 2,
+   "N": 20,
+   "src": "data"
+  },
+  {
+   "anum": "A284177",
+   "text": "a(n) = a(n-2) + 256*a(n-8) - 256*a(n-10) for n>14.",
+   "n": 17,
+   "data": "2728",
+   "formula": "2216",
+   "nbad": 10,
+   "N": 35,
+   "src": "data"
+  },
+  {
+   "anum": "A284178",
+   "text": "a(n) = 4*a(n-2) + a(n-8) - 4*a(n-10) for n>14.",
+   "n": 17,
+   "data": "21824",
+   "formula": "21568",
+   "nbad": 9,
+   "N": 34,
+   "src": "data"
+  },
+  {
+   "anum": "A284179",
+   "text": "a(n) = a(n-1) + 10000*a(n-4) - 10000*a(n-5) for n>10.",
+   "n": 13,
+   "data": "10111111111111",
+   "formula": "10111111101111",
+   "nbad": 2,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A284180",
+   "text": "a(n) = 10*a(n-1) + a(n-4) - 10*a(n-5) for n>4.",
+   "n": 5,
+   "data": "111101",
+   "formula": "111001",
+   "nbad": 14,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A284181",
+   "text": "a(n) = a(n-1) + 16*a(n-4) - 16*a(n-5) for n>10.",
+   "n": 13,
+   "data": "12287",
+   "formula": "12271",
+   "nbad": 6,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A284182",
+   "text": "a(n) = 2*a(n-1) + a(n-4) - 2*a(n-5) for n>10.",
+   "n": 13,
+   "data": "16381",
+   "formula": "15869",
+   "nbad": 5,
+   "N": 32,
+   "src": "data"
+  },
+  {
+   "anum": "A284480",
+   "text": "a(n) = 10*a(n-1) + a(n-4) - 10*a(n-5) for n>5.",
+   "n": 7,
+   "data": "11110111",
+   "formula": "11111111",
+   "nbad": 4,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A284481",
+   "text": "a(n) = a(n-1) + 16*a(n-4) - 16*a(n-5) for n>5.",
+   "n": 7,
+   "data": "239",
+   "formula": "255",
+   "nbad": 7,
+   "N": 32,
+   "src": "data"
+  },
+  {
+   "anum": "A284482",
+   "text": "a(n) = 2*a(n-1) + a(n-4) - 2*a(n-5) for n>5.",
+   "n": 7,
+   "data": "247",
+   "formula": "255",
+   "nbad": 7,
+   "N": 32,
+   "src": "data"
+  },
+  {
+   "anum": "A284940",
+   "text": "a(n) = 111*a(n-2) - 1110*a(n-4) + 1000*a(n-6) for n>6.",
+   "n": 8,
+   "data": "11110",
+   "formula": "11000",
+   "nbad": 8,
+   "N": 22,
+   "src": "data"
+  },
+  {
+   "anum": "A285612",
+   "text": "a(n) = a(n-1) + 10*a(n-2) - 10*a(n-3) for n>2.",
+   "n": 4,
+   "data": "110",
+   "formula": "100",
+   "nbad": 23,
+   "N": 26,
+   "src": "data"
+  },
+  {
+   "anum": "A285613",
+   "text": "a(n) = 10*a(n-1) + 10*a(n-2) - 100*a(n-3) for n>2.",
+   "n": 4,
+   "data": "1100",
+   "formula": "100",
+   "nbad": 17,
+   "N": 20,
+   "src": "data"
+  },
+  {
+   "anum": "A285643",
+   "text": "a(n) = 101*a(n-2) - 100*a(n-4) for n>3.",
+   "n": 5,
+   "data": "111100",
+   "formula": "110100",
+   "nbad": 21,
+   "N": 25,
+   "src": "data"
+  },
+  {
+   "anum": "A285644",
+   "text": "a(n) = 101*a(n-2) - 100*a(n-4) for n>3.",
+   "n": 5,
+   "data": "1111",
+   "formula": "1011",
+   "nbad": 16,
+   "N": 20,
+   "src": "data"
+  },
+  {
+   "anum": "A285645",
+   "text": "a(n) = 5*a(n-2) - 4*a(n-4) for n>3.",
+   "n": 5,
+   "data": "60",
+   "formula": "52",
+   "nbad": 38,
+   "N": 42,
+   "src": "data"
+  },
+  {
+   "anum": "A285646",
+   "text": "a(n) = 5*a(n-2) - 4*a(n-4) for n>3.",
+   "n": 5,
+   "data": "15",
+   "formula": "11",
+   "nbad": 29,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A285833",
+   "text": "a(n) = 111*a(n-2) - 1110*a(n-4) + 1000*a(n-6) for n>6.",
+   "n": 8,
+   "data": "11110000",
+   "formula": "110000",
+   "nbad": 6,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A285834",
+   "text": "a(n) = 7*a(n-2) - 14*a(n-4) + 8*a(n-6) for n>6.",
+   "n": 8,
+   "data": "30",
+   "formula": "24",
+   "nbad": 15,
+   "N": 36,
+   "src": "data"
+  },
+  {
+   "anum": "A285835",
+   "text": "a(n) = 7*a(n-2) - 14*a(n-4) + 8*a(n-6) for n>6.",
+   "n": 8,
+   "data": "240",
+   "formula": "48",
+   "nbad": 13,
+   "N": 32,
+   "src": "data"
+  },
+  {
+   "anum": "A286430",
+   "text": "a(n) = 3*a(n-1) - 3*a(n-2) + a(n-3) for n>2.",
+   "n": 4,
+   "data": "36",
+   "formula": "0",
+   "nbad": 29,
+   "N": 32,
+   "src": "data"
+  },
+  {
+   "anum": "A286770",
+   "text": "a(n) = 101*a(n-2) - 100*a(n-4) for n>4.",
+   "n": 6,
+   "data": "1",
+   "formula": "101",
+   "nbad": 11,
+   "N": 26,
+   "src": "data"
+  },
+  {
+   "anum": "A286771",
+   "text": "a(n) = 101*a(n-2) - 100*a(n-4) for n>4.",
+   "n": 6,
+   "data": "1000000",
+   "formula": "1010000",
+   "nbad": 7,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A286772",
+   "text": "a(n) = 1 for n>2.",
+   "n": 3,
+   "data": "14",
+   "formula": "1",
+   "nbad": 20,
+   "N": 42,
+   "src": "data"
+  },
+  {
+   "anum": "A286772",
+   "text": "a(n) = 5*a(n-2) - 4*a(n-4) for n>4.",
+   "n": 6,
+   "data": "1",
+   "formula": "5",
+   "nbad": 19,
+   "N": 42,
+   "src": "data"
+  },
+  {
+   "anum": "A287190",
+   "text": "a(n) = 101*a(n-2) - 100*a(n-4) for n>4.",
+   "n": 6,
+   "data": "11",
+   "formula": "1111",
+   "nbad": 10,
+   "N": 25,
+   "src": "data"
+  },
+  {
+   "anum": "A287191",
+   "text": "a(n) = 101*a(n-2) - 100*a(n-4) for n>4.",
+   "n": 6,
+   "data": "1100000",
+   "formula": "1111000",
+   "nbad": 7,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A287192",
+   "text": "a(n) = 5*a(n-2) - 4*a(n-4) for n>4.",
+   "n": 6,
+   "data": "3",
+   "formula": "15",
+   "nbad": 19,
+   "N": 42,
+   "src": "data"
+  },
+  {
+   "anum": "A287193",
+   "text": "a(n) = 5*a(n-2) - 4*a(n-4) for n>4.",
+   "n": 6,
+   "data": "96",
+   "formula": "120",
+   "nbad": 14,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A287199",
+   "text": "a(n) = 5*a(n-2) - 4*a(n-4) for n>3.",
+   "n": 5,
+   "data": "15",
+   "formula": "3",
+   "nbad": 15,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A287271",
+   "text": "a(n) = a(n-4) for n>16.",
+   "n": 20,
+   "data": "4",
+   "formula": "5",
+   "nbad": 17,
+   "N": 86,
+   "src": "data"
+  },
+  {
+   "anum": "A288020",
+   "text": "a(n) = 101*a(n-2) - 100*a(n-4) for n>4.",
+   "n": 6,
+   "data": "11",
+   "formula": "1011",
+   "nbad": 20,
+   "N": 25,
+   "src": "data"
+  },
+  {
+   "anum": "A288761",
+   "text": "a(n) = 101*a(n-2) - 100*a(n-4) for n>4.",
+   "n": 6,
+   "data": "1100000",
+   "formula": "1101000",
+   "nbad": 15,
+   "N": 20,
+   "src": "data"
+  },
+  {
+   "anum": "A288762",
+   "text": "a(n) = 5*a(n-2) - 4*a(n-4) for n>4.",
+   "n": 6,
+   "data": "3",
+   "formula": "11",
+   "nbad": 37,
+   "N": 42,
+   "src": "data"
+  },
+  {
+   "anum": "A288763",
+   "text": "a(n) = 5*a(n-2) - 4*a(n-4) for n>4.",
+   "n": 6,
+   "data": "96",
+   "formula": "104",
+   "nbad": 28,
+   "N": 33,
+   "src": "data"
+  },
+  {
+   "anum": "A290412",
+   "text": "a(n) = 10*a(n-1) + 11*a(n-2) - 110*a(n-3) - 10*a(n-4) + 100*a(n-5) for n>6.",
+   "n": 8,
+   "data": "111100000",
+   "formula": "111099890",
+   "nbad": 12,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A290413",
+   "text": "a(n) = a(n-1) + 110*a(n-2) - 110*a(n-3) - 1000*a(n-4) + 1000*a(n-5) for n>6.",
+   "n": 8,
+   "data": "1111",
+   "formula": "-10998889",
+   "nbad": 15,
+   "N": 22,
+   "src": "data"
+  },
+  {
+   "anum": "A290414",
+   "text": "a(n) = 2*a(n-1) + 3*a(n-2) - 6*a(n-3) - 2*a(n-4) + 4*a(n-5) for n>6.",
+   "n": 8,
+   "data": "480",
+   "formula": "474",
+   "nbad": 25,
+   "N": 32,
+   "src": "data"
+  },
+  {
+   "anum": "A290415",
+   "text": "a(n) = a(n-1) + 6*a(n-2) - 6*a(n-3) - 8*a(n-4) + 8*a(n-5) for n>6.",
+   "n": 8,
+   "data": "15",
+   "formula": "-177",
+   "nbad": 29,
+   "N": 36,
+   "src": "data"
+  },
+  {
+   "anum": "A290525",
+   "text": "a(n) = 10*a(n-1) + 11*a(n-2) - 110*a(n-3) - 10*a(n-4) + 100*a(n-5) for n>4.",
+   "n": 6,
+   "data": "1110000",
+   "formula": "1109890",
+   "nbad": 14,
+   "N": 19,
+   "src": "data"
+  },
+  {
+   "anum": "A290526",
+   "text": "a(n) = a(n-1) + 110*a(n-2) - 110*a(n-3) - 1000*a(n-4) + 1000*a(n-5) for n>4.",
+   "n": 6,
+   "data": "111",
+   "formula": "-109889",
+   "nbad": 17,
+   "N": 22,
+   "src": "data"
+  },
+  {
+   "anum": "A290527",
+   "text": "a(n) = 2*a(n-1) + 3*a(n-2) - 6*a(n-3) - 2*a(n-4) + 4*a(n-5) for n>4.",
+   "n": 6,
+   "data": "112",
+   "formula": "106",
+   "nbad": 27,
+   "N": 32,
+   "src": "data"
+  },
+  {
+   "anum": "A290528",
+   "text": "a(n) = a(n-1) + 6*a(n-2) - 6*a(n-3) - 8*a(n-4) + 8*a(n-5) for n>4.",
+   "n": 6,
+   "data": "7",
+   "formula": "-41",
+   "nbad": 31,
+   "N": 36,
+   "src": "data"
+  },
+  {
+   "anum": "A293239",
+   "text": "a(n) = 2*a(n-1) - a(n-2) + a(n-4) - 2*a(n-5) + a(n-6) for n>6.",
+   "n": 8,
+   "data": "35",
+   "formula": "36",
+   "nbad": 46,
+   "N": 53,
+   "src": "data"
+  },
+  {
+   "anum": "A293821",
+   "text": "G.f.: x^3*(1 - x^2 + 2*x^3) / ((1 - x)^4*(1 + x)^3*(1 + x^2)).",
+   "n": 5,
+   "data": "1",
+   "formula": "2",
+   "nbad": 55,
+   "N": 59,
+   "src": "data"
+  },
+  {
+   "anum": "A297741",
+   "text": "Conjecture: a(n) = 62*n^2 + 30*n - 55 for n >= 10.",
+   "n": 10,
+   "data": "5233",
+   "formula": "6445",
+   "nbad": 31,
+   "N": 40,
+   "src": "data"
+  },
+  {
+   "anum": "A297953",
+   "text": "Empirical g.f.: (1 + x)*(1 + 2*x^2 - 4*x^3) / ((1 - x)*(1 - 2*x)*(1 + x + 2*x^2)). - _Colin Barker_, Feb 19 2018",
+   "n": 1,
+   "data": "1",
+   "formula": "3",
+   "nbad": 32,
+   "N": 32,
+   "src": "data"
+  },
+  {
+   "anum": "A298022",
+   "text": "a(n) = a(n-1) + a(n-3) - a(n-4) for n>5. (End)",
+   "n": 8,
+   "data": "37",
+   "formula": "39",
+   "nbad": 49,
+   "N": 56,
+   "src": "data"
+  },
+  {
+   "anum": "A298023",
+   "text": "a(n) = 2*a(n-1) - a(n-2) + a(n-3) - 2*a(n-4) + a(n-5) for n>5.",
+   "n": 8,
+   "data": "161",
+   "formula": "163",
+   "nbad": 40,
+   "N": 47,
+   "src": "data"
+  },
+  {
+   "anum": "A298793",
+   "text": "a(n) = a(n-1) - 2*a(n-2) + 2*a(n-3) - 2*a(n-4) + 3*a(n-5) - 3*a(n-6) + 4*a(n-7) - 4*a(n-8) + 4*a(n-9) - 3*a(n-10) + 3*a(n-11) - 2*a(n-12) + 2*a(n-13) - 2*a(n-14) + a(n-15) - a(n-16) for n>16.",
+   "n": 18,
+   "data": "54",
+   "formula": "55",
+   "nbad": 30,
+   "N": 59,
+   "src": "data"
+  },
+  {
+   "anum": "A298795",
+   "text": "a(n) = a(n-1) - 2*a(n-2) + 2*a(n-3) - 2*a(n-4) + 3*a(n-5) - 3*a(n-6) + 4*a(n-7) - 4*a(n-8) + 4*a(n-9) - 3*a(n-10) + 3*a(n-11) - 2*a(n-12) + 2*a(n-13) - 2*a(n-14) + a(n-15) - a(n-16) for n>16.",
+   "n": 18,
+   "data": "55",
+   "formula": "56",
+   "nbad": 30,
+   "N": 59,
+   "src": "data"
+  },
+  {
+   "anum": "A299017",
+   "text": "a(n) = 3*a(n-1) - 3*a(n-2) + a(n-3) for n>3.",
+   "n": 5,
+   "data": "21",
+   "formula": "15",
+   "nbad": 11,
+   "N": 15,
+   "src": "data"
+  },
+  {
+   "anum": "A301283",
+   "text": "a(n) = a(n-1) - 2*a(n-2) + 3*a(n-3) - 2*a(n-4) + 3*a(n-5) - 2*a(n-6) + a(n-7) - a(n-8) for n>8.",
+   "n": 10,
+   "data": "29",
+   "formula": "30",
+   "nbad": 48,
+   "N": 58,
+   "src": "data"
+  },
+  {
+   "anum": "A301877",
+   "text": "a(n) = 7*a(n-1) - 18*a(n-2) + 20*a(n-3) - 6*a(n-4) - 6*a(n-5) + 5*a(n-6) - a(n-7) for n>10. (End)",
+   "n": 11,
+   "data": "969",
+   "formula": "908",
+   "nbad": 27,
+   "N": 37,
+   "src": "data"
+  },
+  {
+   "anum": "A305503",
+   "text": "G.f.: x^14*(9 - 9*x + x^2) / (1 - x)^2.",
+   "n": 14,
+   "data": "0",
+   "formula": "9",
+   "nbad": 33,
+   "N": 47,
+   "src": "data"
+  },
+  {
+   "anum": "A320666",
+   "text": "a(n) = a(n-1) + 2*a(n-3) - 2*a(n-4) - a(n-6) + a(n-7) for n>9.",
+   "n": 10,
+   "data": "61",
+   "formula": "62",
+   "nbad": 15,
+   "N": 24,
+   "src": "data"
+  },
+  {
+   "anum": "A322055",
+   "text": "a(n) = a(n-1) + 2*a(n-4) - 2*a(n-5) - a(n-8) + a(n-9) for n>8.",
+   "n": 10,
+   "data": "881",
+   "formula": "889",
+   "nbad": 18,
+   "N": 43,
+   "src": "data"
+  },
+  {
+   "anum": "A322056",
+   "text": "a(n) = 2*a(n-4) - a(n-8) for n>8.",
+   "n": 10,
+   "data": "232",
+   "formula": "240",
+   "nbad": 33,
+   "N": 52,
+   "src": "data"
+  },
+  {
+   "anum": "A322600",
+   "text": "a(n) = a(n-1) + a(n-2) - a(n-5) - a(n-6) - a(n-7) + a(n-8) + a(n-9) + a(n-10) - a(n-13) - a(n-14) + a(n-15) for n>15.",
+   "n": 16,
+   "data": "39045",
+   "formula": "39038",
+   "nbad": 21,
+   "N": 36,
+   "src": "data"
+  },
+  {
+   "anum": "A325689",
+   "text": "a(n) = a(n-1) + 2*a(n-2) - 2*a(n-3) - a(n-4) + a(n-5).",
+   "n": 5,
+   "data": "6",
+   "formula": "2",
+   "nbad": 51,
+   "N": 55,
+   "src": "data"
+  },
+  {
+   "anum": "A328279",
+   "text": "a(n) = a(n-1) + 9*a(n-4) - 9*a(n-5) + 10*a(n-8) - 10*a(n-9) for n>17.",
+   "n": 18,
+   "data": "17182",
+   "formula": "17642",
+   "nbad": 23,
+   "N": 40,
+   "src": "data"
+  },
+  {
+   "anum": "A333905",
+   "text": "a(n) = 2*a(n-2) for n>6.",
+   "n": 8,
+   "data": "8",
+   "formula": "12",
+   "nbad": 22,
+   "N": 51,
+   "src": "data"
+  },
+  {
+   "anum": "A334501",
+   "text": "a(n) = 2*a(n-4) - a(n-8) for n>8.",
+   "n": 10,
+   "data": "10",
+   "formula": "11",
+   "nbad": 31,
+   "N": 70,
+   "src": "data"
+  }
+ ]
+}
