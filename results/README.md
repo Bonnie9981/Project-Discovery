@@ -18,6 +18,9 @@
 | [A336482/](A336482/) | 組合：左到右極大值總數 = 最大部分和的差分；A119706 的 Mathar 猜想（證明） | DISC-0029 |
 | [A212339/](A212339/) | 132-避免排列 marked mesh pattern 的 x 係數 g.f.（A212339、A212341 證明；A212344、A212345 補出處） | DISC-0031 |
 | [A336662/](A336662/) | 一直轉彎的蛇 × 2 = Manhattan 格子無接觸路徑；A337353 公式下標更正 | DISC-0032 |
+| [A265382/](A265382/) | 規則 158 前 n 列 ON 總數：條目遞迴抄錯（更正），列形歸納證明 Barker 猜想 | DISC-0035 |
+| [A269637/](A269637/) | Hardin 字串計數：遞迴少印三項（補上，電腦輔助證明） | DISC-0035 |
+| [A283644/](A283644/) | 二維規則 694 x 軸：Barker 猜想與資料矛盾（推翻），新猜想驗到 n = 500 | DISC-0035 |
 | [rule54-transient/](rule54-transient/) | 規則 54 暫態，新序列草稿 | DISC-0010～0012 |
 | [locating-dominating-path/](locating-dominating-path/) | 路徑圖定位支配集個數，新序列草稿（生成函數，證明） | DISC-0027 |
 | [identifying-code-path/](identifying-code-path/) | 路徑圖識別碼個數，新序列草稿（7 階遞迴，證明） | DISC-0027 |
